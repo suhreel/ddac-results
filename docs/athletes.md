@@ -19,7 +19,7 @@ _Auto-generated 2026-11-28 from the results database. 123 athletes. Highlights a
 | Barney Flannery | 2 | 2026-07-03 | 2026-11-07 |  |
 | Barry Foley | 2 | 2026-05-19 | 2026-07-03 |  |
 | Barry Sullivan | 2 | 2026-05-30 | 2026-07-03 |  |
-| Beatrice Cunningham | 1 | 2026-11-07 | 2026-11-07 |  |
+| Beatrice Cunningham | 2 | 2026-11-07 | 2026-11-28 | 3rd overall — Leinster XC Day 4 - Juv B & MXD RELAYS (2026-11-28) |
 | Bobby Daly | 2 | 2026-11-07 | 2026-11-22 |  |
 | Brian Carrig | 2 | 2026-07-03 | 2026-08-29 |  |
 | Brian Guilfoyle | 2 | 2026-07-03 | 2026-07-31 |  |
@@ -36,14 +36,14 @@ _Auto-generated 2026-11-28 from the results database. 123 athletes. Highlights a
 | Darragh Minogue | 3 | 2026-08-29 | 2026-11-22 |  |
 | David O'Neill | 1 | 2026-11-07 | 2026-11-07 |  |
 | Dean Smith | 1 | 2026-08-29 | 2026-08-29 |  |
-| Dearbhla Johnston | 2 | 2026-11-07 | 2026-11-22 |  |
+| Dearbhla Johnston | 3 | 2026-11-07 | 2026-11-28 |  |
 | Eimear Marron | 2 | 2026-02-01 | 2026-07-31 |  |
 | Elizabeth Townshend | 1 | 2026-07-03 | 2026-07-03 |  |
 | Elma Martin | 1 | 2026-05-19 | 2026-05-19 |  |
 | Emily Garvey | 2 | 2026-11-07 | 2026-11-22 |  |
 | Emmet Steenson | 2 | 2026-02-01 | 2026-05-10 |  |
-| Eve Cunningham | 1 | 2026-11-07 | 2026-11-07 |  |
-| Eve Russell | 1 | 2026-11-07 | 2026-11-07 |  |
+| Eve Cunningham | 2 | 2026-11-07 | 2026-11-28 |  |
+| Eve Russell | 2 | 2026-11-07 | 2026-11-28 | 3rd overall — Leinster XC Day 4 - Juv B & MXD RELAYS (2026-11-28) |
 | Fatih Zitouche | 1 | 2026-05-31 | 2026-05-31 |  |
 | Frank Brady | 1 | 2026-11-07 | 2026-11-07 |  |
 | Gavin Bruce | 1 | 2026-02-01 | 2026-02-01 |  |
@@ -87,7 +87,7 @@ _Auto-generated 2026-11-28 from the results database. 123 athletes. Highlights a
 | Michelle Egan | 1 | 2026-02-01 | 2026-02-01 |  |
 | Mike Staunton | 4 | 2026-01-11 | 2026-07-03 |  |
 | Morgan Reid | 1 | 2026-02-01 | 2026-02-01 |  |
-| Nessa Foley | 1 | 2026-11-07 | 2026-11-07 |  |
+| Nessa Foley | 2 | 2026-11-07 | 2026-11-28 |  |
 | Niall Donnelly | 4 | 2026-05-20 | 2026-08-12 | 3rd in 800m Men Grade D — Dublin Graded Meet 5 2026 (2026-06-14) |
 | Niamh Brogan | 1 | 2026-07-03 | 2026-07-03 |  |
 | Niamh Matthews | 1 | 2026-07-03 | 2026-07-03 |  |
@@ -125,5 +125,5 @@ _Auto-generated 2026-11-28 from the results database. 123 athletes. Highlights a
 | Stephen Gill | 1 | 2026-02-01 | 2026-02-01 |  |
 | Thady Lynch | 2 | 2026-02-01 | 2026-07-03 |  |
 | Thomas Breen | 4 | 2026-02-01 | 2026-07-03 |  |
-| Yasaman Nuri | 1 | 2026-11-07 | 2026-11-07 |  |
+| Yasaman Nuri | 2 | 2026-11-07 | 2026-11-28 | 1st overall — Leinster XC Day 4 - Juv B & MXD RELAYS (2026-11-28) |
 | Yasmin Canning | 1 | 2026-05-19 | 2026-05-19 |  |

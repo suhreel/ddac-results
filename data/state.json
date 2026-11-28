@@ -51,7 +51,7 @@
    }
   }
  },
- "last_run": "2026-11-28T08:58:48+00:00",
+ "last_run": "2026-11-28T17:28:29+00:00",
  "myrunresults": {
   "events": {
    "5900": {
@@ -78,6 +78,12 @@
     "ddac": 14,
     "name": "Leinster Senior, Juvenile Uneven Ages"
    },
+   "6236": {
+    "checked": "2026-11-28T17:28",
+    "date": "2026-11-28",
+    "ddac": 6,
+    "name": "Leinster XC Day 4 - Juv B & MXD RELAYS"
+   },
    "6362": {
     "checked": "2026-11-18T03:37",
     "date": "2026-11-01",
@@ -89,6 +95,12 @@
     "date": "2026-11-15",
     "ddac": 0,
     "name": "Munster Intermediate and Juv B XC 2026"
+   },
+   "6367": {
+    "checked": "2026-11-28T17:28",
+    "date": "2026-11-28",
+    "ddac": 0,
+    "name": "Waterford A.C. Half Marathon 2026"
    },
    "6393": {
     "checked": "2026-11-18T03:37",
@@ -139,7 +151,7 @@
     "name": "123.ie National U18 & U20 XC 2026"
    },
    "6662": {
-    "checked": "2026-11-28T08:58",
+    "checked": "2026-11-28T17:28",
     "date": "2026-11-24",
     "ddac": 0,
     "name": "Day 2 Sidea Pexpo Schools Games National Basketball Arena"
@@ -3102,6 +3114,13 @@
     "name": "Tralee Corprate 5-10km",
     "via": "raceresult"
    },
+   "434344": {
+    "checked": "2026-11-28T17:28",
+    "date": "2026-11-28",
+    "ddac": 0,
+    "name": "Podium4Sport Seeley Cup 10k 2026",
+    "via": "popupraces"
+   },
    "434417": {
     "checked": "2026-11-20T17:08",
     "date": "2026-11-14",
@@ -3315,6 +3334,7 @@
    "https://www.popupraces.ie/race/phoenix-energy-belfast-city-half-marathon-2026/": "423022",
    "https://www.popupraces.ie/race/phoenix-energy-belfast-city-marathon-2026/": "395136",
    "https://www.popupraces.ie/race/phoenix-energy-belfast-city-womens-10k-2026/": "406390",
+   "https://www.popupraces.ie/race/podium4sport-seeley-cup-10k-2026/": "434344",
    "https://www.popupraces.ie/race/polish-independence-run-2026/": "433664",
    "https://www.popupraces.ie/race/rare-to-real-the-run/": "411861",
    "https://www.popupraces.ie/race/ras-na-mban-2026/": "417318",

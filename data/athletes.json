@@ -554,6 +554,21 @@
  "beatrice cunningham": {
   "results": [
    {
+    "date": "2026-11-28",
+    "event": "Leinster XC Day 4 - Juv B & MXD RELAYS",
+    "series": "leinster xc day 4 juv b mxd relays",
+    "race": "Girls U17",
+    "time": "00:11:42",
+    "place": "3",
+    "category": "",
+    "cat_place": "3",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/leinster_xc_day_4__juv_b__mxd_relays/6236/results",
+    "highlights": [
+     "3rd overall"
+    ]
+   },
+   {
     "date": "2026-11-07",
     "event": "Leinster Senior, Juvenile Uneven Ages",
     "series": "leinster senior juvenile uneven ages",
@@ -568,10 +583,12 @@
    }
   ],
   "name": "Beatrice Cunningham",
-  "races": 1,
+  "races": 2,
   "first_seen": "2026-11-07",
-  "latest": "2026-11-07",
-  "highlights": []
+  "latest": "2026-11-28",
+  "highlights": [
+   "3rd overall — Leinster XC Day 4 - Juv B & MXD RELAYS (2026-11-28)"
+  ]
  },
  "bobby daly": {
   "results": [
@@ -1149,6 +1166,19 @@
  "dearbhla johnston": {
   "results": [
    {
+    "date": "2026-11-28",
+    "event": "Leinster XC Day 4 - Juv B & MXD RELAYS",
+    "series": "leinster xc day 4 juv b mxd relays",
+    "race": "Girls U17",
+    "time": "00:12:16",
+    "place": "7",
+    "category": "",
+    "cat_place": "7",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/leinster_xc_day_4__juv_b__mxd_relays/6236/results",
+    "highlights": []
+   },
+   {
     "date": "2026-11-22",
     "event": "123.ie National Even U12 to U16 XC 2026",
     "series": "123 ie national even u12 to u16 xc",
@@ -1176,9 +1206,9 @@
    }
   ],
   "name": "Dearbhla Johnston",
-  "races": 2,
+  "races": 3,
   "first_seen": "2026-11-07",
-  "latest": "2026-11-22",
+  "latest": "2026-11-28",
   "highlights": []
  },
  "eimear marron": {
@@ -1333,6 +1363,19 @@
  "cunningham eve": {
   "results": [
    {
+    "date": "2026-11-28",
+    "event": "Leinster XC Day 4 - Juv B & MXD RELAYS",
+    "series": "leinster xc day 4 juv b mxd relays",
+    "race": "Girls U13",
+    "time": "00:05:47",
+    "place": "14",
+    "category": "",
+    "cat_place": "14",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/leinster_xc_day_4__juv_b__mxd_relays/6236/results",
+    "highlights": []
+   },
+   {
     "date": "2026-11-07",
     "event": "Leinster Senior, Juvenile Uneven Ages",
     "series": "leinster senior juvenile uneven ages",
@@ -1347,13 +1390,28 @@
    }
   ],
   "name": "Eve Cunningham",
-  "races": 1,
+  "races": 2,
   "first_seen": "2026-11-07",
-  "latest": "2026-11-07",
+  "latest": "2026-11-28",
   "highlights": []
  },
  "eve russell": {
   "results": [
+   {
+    "date": "2026-11-28",
+    "event": "Leinster XC Day 4 - Juv B & MXD RELAYS",
+    "series": "leinster xc day 4 juv b mxd relays",
+    "race": "Girls U15",
+    "time": "00:09:53",
+    "place": "3",
+    "category": "",
+    "cat_place": "3",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/leinster_xc_day_4__juv_b__mxd_relays/6236/results",
+    "highlights": [
+     "3rd overall"
+    ]
+   },
    {
     "date": "2026-11-07",
     "event": "Leinster Senior, Juvenile Uneven Ages",
@@ -1369,10 +1427,12 @@
    }
   ],
   "name": "Eve Russell",
-  "races": 1,
+  "races": 2,
   "first_seen": "2026-11-07",
-  "latest": "2026-11-07",
-  "highlights": []
+  "latest": "2026-11-28",
+  "highlights": [
+   "3rd overall — Leinster XC Day 4 - Juv B & MXD RELAYS (2026-11-28)"
+  ]
  },
  "fatih zitouche": {
   "results": [
@@ -2591,6 +2651,19 @@
  "foley nessa": {
   "results": [
    {
+    "date": "2026-11-28",
+    "event": "Leinster XC Day 4 - Juv B & MXD RELAYS",
+    "series": "leinster xc day 4 juv b mxd relays",
+    "race": "Girls U15",
+    "time": "00:10:07",
+    "place": "12",
+    "category": "",
+    "cat_place": "12",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/leinster_xc_day_4__juv_b__mxd_relays/6236/results",
+    "highlights": []
+   },
+   {
     "date": "2026-11-07",
     "event": "Leinster Senior, Juvenile Uneven Ages",
     "series": "leinster senior juvenile uneven ages",
@@ -2605,9 +2678,9 @@
    }
   ],
   "name": "Nessa Foley",
-  "races": 1,
+  "races": 2,
   "first_seen": "2026-11-07",
-  "latest": "2026-11-07",
+  "latest": "2026-11-28",
   "highlights": []
  },
  "donnelly niall": {
@@ -3970,6 +4043,21 @@
  "nuri yasaman": {
   "results": [
    {
+    "date": "2026-11-28",
+    "event": "Leinster XC Day 4 - Juv B & MXD RELAYS",
+    "series": "leinster xc day 4 juv b mxd relays",
+    "race": "Girls U15",
+    "time": "00:09:41",
+    "place": "1",
+    "category": "",
+    "cat_place": "1",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/leinster_xc_day_4__juv_b__mxd_relays/6236/results",
+    "highlights": [
+     "1st overall"
+    ]
+   },
+   {
     "date": "2026-11-07",
     "event": "Leinster Senior, Juvenile Uneven Ages",
     "series": "leinster senior juvenile uneven ages",
@@ -3984,10 +4072,12 @@
    }
   ],
   "name": "Yasaman Nuri",
-  "races": 1,
+  "races": 2,
   "first_seen": "2026-11-07",
-  "latest": "2026-11-07",
-  "highlights": []
+  "latest": "2026-11-28",
+  "highlights": [
+   "1st overall — Leinster XC Day 4 - Juv B & MXD RELAYS (2026-11-28)"
+  ]
  },
  "canning yasmin": {
   "results": [
