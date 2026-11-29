@@ -51,7 +51,7 @@
    }
   }
  },
- "last_run": "2026-11-28T22:57:27+00:00",
+ "last_run": "2026-11-29T03:37:57+00:00",
  "myrunresults": {
   "events": {
    "5900": {
@@ -79,7 +79,7 @@
     "name": "Leinster Senior, Juvenile Uneven Ages"
    },
    "6236": {
-    "checked": "2026-11-28T22:57",
+    "checked": "2026-11-29T03:37",
     "date": "2026-11-28",
     "ddac": 6,
     "name": "Leinster XC Day 4 - Juv B & MXD RELAYS"
@@ -97,7 +97,7 @@
     "name": "Munster Intermediate and Juv B XC 2026"
    },
    "6367": {
-    "checked": "2026-11-28T22:57",
+    "checked": "2026-11-29T03:37",
     "date": "2026-11-28",
     "ddac": 0,
     "name": "Waterford A.C. Half Marathon 2026"
@@ -3115,7 +3115,7 @@
     "via": "raceresult"
    },
    "434344": {
-    "checked": "2026-11-28T17:28",
+    "checked": "2026-11-29T03:37",
     "date": "2026-11-28",
     "ddac": 0,
     "name": "Podium4Sport Seeley Cup 10k 2026",
@@ -3154,6 +3154,13 @@
     "date": "2026-11-22",
     "ddac": 0,
     "name": "The Great Duckett Run 5K & 10K",
+    "via": "raceresult"
+   },
+   "437970": {
+    "checked": "2026-11-29T03:37",
+    "date": "2026-11-29",
+    "ddac": 0,
+    "name": "April Banks 5k & 3K 2026",
     "via": "raceresult"
    }
   },
