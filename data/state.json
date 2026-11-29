@@ -51,7 +51,7 @@
    }
   }
  },
- "last_run": "2026-11-29T12:36:27+00:00",
+ "last_run": "2026-11-29T20:54:54+00:00",
  "myrunresults": {
   "events": {
    "5900": {
@@ -79,7 +79,7 @@
     "name": "Leinster Senior, Juvenile Uneven Ages"
    },
    "6236": {
-    "checked": "2026-11-29T12:36",
+    "checked": "2026-11-29T20:54",
     "date": "2026-11-28",
     "ddac": 6,
     "name": "Leinster XC Day 4 - Juv B & MXD RELAYS"
@@ -97,13 +97,13 @@
     "name": "Munster Intermediate and Juv B XC 2026"
    },
    "6366": {
-    "checked": "2026-11-29T12:36",
+    "checked": "2026-11-29T20:54",
     "date": "2026-11-29",
     "ddac": 0,
     "name": "Munster Master & Juv Relay Finals 2026"
    },
    "6367": {
-    "checked": "2026-11-29T12:36",
+    "checked": "2026-11-29T20:54",
     "date": "2026-11-28",
     "ddac": 0,
     "name": "Waterford A.C. Half Marathon 2026"
@@ -121,7 +121,7 @@
     "name": "Johnny McKenna Charity Run 2026"
    },
    "6400": {
-    "checked": "2026-11-29T12:36",
+    "checked": "2026-11-29T20:54",
     "date": "2026-11-29",
     "ddac": 0,
     "name": "North Clondalkin RC Santa Dash 5k"
@@ -167,6 +167,12 @@
     "date": "2026-11-24",
     "ddac": 0,
     "name": "Day 2 Sidea Pexpo Schools Games National Basketball Arena"
+   },
+   "6675": {
+    "checked": "2026-11-29T20:54",
+    "date": "2026-11-29",
+    "ddac": 0,
+    "name": "Munster Juv Relays 2026"
    }
   }
  },
@@ -3127,10 +3133,17 @@
     "via": "raceresult"
    },
    "434344": {
-    "checked": "2026-11-29T03:37",
+    "checked": "2026-11-29T20:54",
     "date": "2026-11-28",
     "ddac": 0,
     "name": "Podium4Sport Seeley Cup 10k 2026",
+    "via": "popupraces"
+   },
+   "434345": {
+    "checked": "2026-11-29T20:54",
+    "date": "2026-11-29",
+    "ddac": 0,
+    "name": "Croi Laighean Christmas Jumper Dash 2026",
     "via": "popupraces"
    },
    "434417": {
@@ -3169,7 +3182,7 @@
     "via": "raceresult"
    },
    "437970": {
-    "checked": "2026-11-29T12:36",
+    "checked": "2026-11-29T20:54",
     "date": "2026-11-29",
     "ddac": 0,
     "name": "April Banks 5k & 3K 2026",
@@ -3226,6 +3239,7 @@
    "https://www.popupraces.ie/race/cork-city-10km-2026/": "413377",
    "https://www.popupraces.ie/race/courtown-colour-run-2026/": "",
    "https://www.popupraces.ie/race/craughwell-10mile-10km-road-race-2026/": "407810",
+   "https://www.popupraces.ie/race/croi-laighean-christmas-jumper-dash-2026/": "434345",
    "https://www.popupraces.ie/race/cycling-ireland-national-masters-road-championships-2026/": "422285",
    "https://www.popupraces.ie/race/cycling-ireland-national-road-race-championships-2026-day-2/": "408769",
    "https://www.popupraces.ie/race/cycling-ireland-national-road-race-championships-2026-senior-u23-men/": "408771",
