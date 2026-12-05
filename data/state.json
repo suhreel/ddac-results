@@ -51,7 +51,7 @@
    }
   }
  },
- "last_run": "2026-12-05T01:06:02+00:00",
+ "last_run": "2026-12-05T08:57:17+00:00",
  "myrunresults": {
   "events": {
    "5900": {
@@ -3159,10 +3159,17 @@
     "via": "popupraces"
    },
    "434358": {
-    "checked": "2026-12-05T01:06",
+    "checked": "2026-12-05T08:57",
     "date": "2026-12-04",
     "ddac": 0,
     "name": "Medieval Mile Run 2026",
+    "via": "popupraces"
+   },
+   "434359": {
+    "checked": "2026-12-05T08:57",
+    "date": "2026-12-05",
+    "ddac": 0,
+    "name": "Donore Harriers Jingle Bells 5k and family fun run 2026",
     "via": "popupraces"
    },
    "434417": {
@@ -3208,7 +3215,7 @@
     "via": "raceresult"
    },
    "439101": {
-    "checked": "2026-12-05T01:06",
+    "checked": "2026-12-05T08:57",
     "date": "2026-12-05",
     "ddac": 0,
     "name": "The Pudding Run 2026",
@@ -3317,6 +3324,7 @@
    "https://www.popupraces.ie/race/iwa-run-n-roll-proudly-supported-by-redclick-2026/": "418790",
    "https://www.popupraces.ie/race/jack-cox-10km-2026/": "406422",
    "https://www.popupraces.ie/race/jerry-kiernan-5k-2026/": "411906",
+   "https://www.popupraces.ie/race/jingle-bells-5k-and-family-fun-run-2026/": "434359",
    "https://www.popupraces.ie/race/john-sheehan-5k-2026/": "400470",
    "https://www.popupraces.ie/race/kanturk-3-day-2026/": "396273",
    "https://www.popupraces.ie/race/kilclief-gac-10k-5k-2026/": "410803",
