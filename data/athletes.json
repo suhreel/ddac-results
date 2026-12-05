@@ -313,6 +313,19 @@
  "andrea mccabe": {
   "results": [
    {
+    "date": "2026-12-05",
+    "event": "Donore Harriers Jingle Bells 5k and family fun run 2026",
+    "series": "donore harriers jingle bells 5k and family fun run",
+    "race": "5km",
+    "time": "0:25:12",
+    "place": "1175",
+    "category": "F50",
+    "cat_place": "",
+    "source": "raceresult",
+    "url": "https://my.raceresult.com/434359/results",
+    "highlights": []
+   },
+   {
     "date": "2026-05-03",
     "event": "Dublin Graded Meet 1 2026",
     "series": "dublin graded meet 1",
@@ -327,9 +340,9 @@
    }
   ],
   "name": "Andrea McCabe",
-  "races": 1,
+  "races": 2,
   "first_seen": "2026-05-03",
-  "latest": "2026-05-03",
+  "latest": "2026-12-05",
   "highlights": []
  },
  "andy mcdonnell": {
@@ -752,6 +765,28 @@
   "latest": "2026-07-03",
   "highlights": []
  },
+ "christopher keenan": {
+  "results": [
+   {
+    "date": "2026-12-05",
+    "event": "Donore Harriers Jingle Bells 5k and family fun run 2026",
+    "series": "donore harriers jingle bells 5k and family fun run",
+    "race": "5km",
+    "time": "0:15:06",
+    "place": "20",
+    "category": "M",
+    "cat_place": "",
+    "source": "raceresult",
+    "url": "https://my.raceresult.com/434359/results",
+    "highlights": []
+   }
+  ],
+  "name": "Christopher Keenan",
+  "races": 1,
+  "first_seen": "2026-12-05",
+  "latest": "2026-12-05",
+  "highlights": []
+ },
  "bolton cian": {
   "results": [
    {
@@ -855,6 +890,28 @@
   "races": 1,
   "first_seen": "2026-11-07",
   "latest": "2026-11-07",
+  "highlights": []
+ },
+ "colin cuffe": {
+  "results": [
+   {
+    "date": "2026-12-05",
+    "event": "Donore Harriers Jingle Bells 5k and family fun run 2026",
+    "series": "donore harriers jingle bells 5k and family fun run",
+    "race": "5km",
+    "time": "0:19:39",
+    "place": "889",
+    "category": "M50",
+    "cat_place": "",
+    "source": "raceresult",
+    "url": "https://my.raceresult.com/434359/results",
+    "highlights": []
+   }
+  ],
+  "name": "Colin Cuffe",
+  "races": 1,
+  "first_seen": "2026-12-05",
+  "latest": "2026-12-05",
   "highlights": []
  },
  "colin dyas": {
@@ -1456,8 +1513,43 @@
   "latest": "2026-05-31",
   "highlights": []
  },
+ "fiona murphy": {
+  "results": [
+   {
+    "date": "2026-12-05",
+    "event": "Donore Harriers Jingle Bells 5k and family fun run 2026",
+    "series": "donore harriers jingle bells 5k and family fun run",
+    "race": "5km",
+    "time": "0:22:59",
+    "place": "991",
+    "category": "F40",
+    "cat_place": "",
+    "source": "raceresult",
+    "url": "https://my.raceresult.com/434359/results",
+    "highlights": []
+   }
+  ],
+  "name": "Fiona Murphy",
+  "races": 1,
+  "first_seen": "2026-12-05",
+  "latest": "2026-12-05",
+  "highlights": []
+ },
  "brady frank": {
   "results": [
+   {
+    "date": "2026-12-05",
+    "event": "Donore Harriers Jingle Bells 5k and family fun run 2026",
+    "series": "donore harriers jingle bells 5k and family fun run",
+    "race": "5km",
+    "time": "0:27:56",
+    "place": "1538",
+    "category": "M60",
+    "cat_place": "",
+    "source": "raceresult",
+    "url": "https://my.raceresult.com/434359/results",
+    "highlights": []
+   },
    {
     "date": "2026-11-07",
     "event": "Johnny McKenna Charity Run 2026",
@@ -1473,9 +1565,9 @@
    }
   ],
   "name": "Frank Brady",
-  "races": 1,
+  "races": 2,
   "first_seen": "2026-11-07",
-  "latest": "2026-11-07",
+  "latest": "2026-12-05",
   "highlights": []
  },
  "bruce gavin": {
@@ -2048,6 +2140,28 @@
    "1st FU18 — Johnny McKenna Charity Run 2026 (2026-11-07)"
   ]
  },
+ "connor kerry o": {
+  "results": [
+   {
+    "date": "2026-12-05",
+    "event": "Donore Harriers Jingle Bells 5k and family fun run 2026",
+    "series": "donore harriers jingle bells 5k and family fun run",
+    "race": "5km",
+    "time": "0:26:10",
+    "place": "1260",
+    "category": "F50",
+    "cat_place": "",
+    "source": "raceresult",
+    "url": "https://my.raceresult.com/434359/results",
+    "highlights": []
+   }
+  ],
+  "name": "Kerry O Connor",
+  "races": 1,
+  "first_seen": "2026-12-05",
+  "latest": "2026-12-05",
+  "highlights": []
+ },
  "farrell liam": {
   "results": [
    {
@@ -2169,6 +2283,19 @@
  "cruise linda": {
   "results": [
    {
+    "date": "2026-12-05",
+    "event": "Donore Harriers Jingle Bells 5k and family fun run 2026",
+    "series": "donore harriers jingle bells 5k and family fun run",
+    "race": "5km",
+    "time": "0:25:57",
+    "place": "1398",
+    "category": "F50",
+    "cat_place": "",
+    "source": "raceresult",
+    "url": "https://my.raceresult.com/434359/results",
+    "highlights": []
+   },
+   {
     "date": "2026-02-01",
     "event": "Trim 10 Mile Road Race 2026",
     "series": "trim 10 mile road race",
@@ -2183,9 +2310,31 @@
    }
   ],
   "name": "Linda Cruise",
-  "races": 1,
+  "races": 2,
   "first_seen": "2026-02-01",
-  "latest": "2026-02-01",
+  "latest": "2026-12-05",
+  "highlights": []
+ },
+ "lorraine reilly": {
+  "results": [
+   {
+    "date": "2026-12-05",
+    "event": "Donore Harriers Jingle Bells 5k and family fun run 2026",
+    "series": "donore harriers jingle bells 5k and family fun run",
+    "race": "5km",
+    "time": "0:25:50",
+    "place": "1387",
+    "category": "F40",
+    "cat_place": "",
+    "source": "raceresult",
+    "url": "https://my.raceresult.com/434359/results",
+    "highlights": []
+   }
+  ],
+  "name": "Lorraine Reilly",
+  "races": 1,
+  "first_seen": "2026-12-05",
+  "latest": "2026-12-05",
   "highlights": []
  },
  "irvin louise": {
@@ -2257,6 +2406,19 @@
  "cormican luke": {
   "results": [
    {
+    "date": "2026-12-05",
+    "event": "Donore Harriers Jingle Bells 5k and family fun run 2026",
+    "series": "donore harriers jingle bells 5k and family fun run",
+    "race": "5km",
+    "time": "0:17:19",
+    "place": "188",
+    "category": "M",
+    "cat_place": "",
+    "source": "raceresult",
+    "url": "https://my.raceresult.com/434359/results",
+    "highlights": []
+   },
+   {
     "date": "2026-11-07",
     "event": "Johnny McKenna Charity Run 2026",
     "series": "johnny mckenna charity run",
@@ -2284,9 +2446,9 @@
    }
   ],
   "name": "Luke Cormican",
-  "races": 2,
+  "races": 3,
   "first_seen": "2026-05-19",
-  "latest": "2026-11-07",
+  "latest": "2026-12-05",
   "highlights": []
  },
  "agrios mark": {
@@ -2393,6 +2555,19 @@
  "leech mary": {
   "results": [
    {
+    "date": "2026-12-05",
+    "event": "Donore Harriers Jingle Bells 5k and family fun run 2026",
+    "series": "donore harriers jingle bells 5k and family fun run",
+    "race": "5km",
+    "time": "0:18:23",
+    "place": "313",
+    "category": "F50",
+    "cat_place": "",
+    "source": "raceresult",
+    "url": "https://my.raceresult.com/434359/results",
+    "highlights": []
+   },
+   {
     "date": "2026-07-29",
     "event": "Dublin Graded Meet 8 2026",
     "series": "dublin graded meet 8",
@@ -2446,9 +2621,9 @@
    }
   ],
   "name": "Mary Leech",
-  "races": 4,
+  "races": 5,
   "first_seen": "2026-05-03",
-  "latest": "2026-07-29",
+  "latest": "2026-12-05",
   "highlights": []
  },
  "mary mcdonnell": {
@@ -2686,6 +2861,19 @@
  "donnelly niall": {
   "results": [
    {
+    "date": "2026-12-05",
+    "event": "Donore Harriers Jingle Bells 5k and family fun run 2026",
+    "series": "donore harriers jingle bells 5k and family fun run",
+    "race": "5km",
+    "time": "0:17:57",
+    "place": "267",
+    "category": "M50",
+    "cat_place": "",
+    "source": "raceresult",
+    "url": "https://my.raceresult.com/434359/results",
+    "highlights": []
+   },
+   {
     "date": "2026-08-12",
     "event": "2026 Liberties Fun Run",
     "series": "liberties fun run",
@@ -2741,9 +2929,9 @@
    }
   ],
   "name": "Niall Donnelly",
-  "races": 4,
+  "races": 5,
   "first_seen": "2026-05-20",
-  "latest": "2026-08-12",
+  "latest": "2026-12-05",
   "highlights": [
    "3rd in 800m Men Grade D — Dublin Graded Meet 5 2026 (2026-06-14)"
   ]
@@ -2794,6 +2982,19 @@
  },
  "nuala reilly": {
   "results": [
+   {
+    "date": "2026-12-05",
+    "event": "Donore Harriers Jingle Bells 5k and family fun run 2026",
+    "series": "donore harriers jingle bells 5k and family fun run",
+    "race": "5km",
+    "time": "0:26:24",
+    "place": "1232",
+    "category": "F60",
+    "cat_place": "",
+    "source": "raceresult",
+    "url": "https://my.raceresult.com/434359/results",
+    "highlights": []
+   },
    {
     "date": "2026-08-29",
     "event": "Monasterboice 5k 2026",
@@ -2874,9 +3075,9 @@
    }
   ],
   "name": "Nuala Reilly",
-  "races": 6,
+  "races": 7,
   "first_seen": "2026-02-01",
-  "latest": "2026-08-29",
+  "latest": "2026-12-05",
   "highlights": []
  },
  "nuala reily": {
@@ -3380,6 +3581,19 @@
  "quaile robert": {
   "results": [
    {
+    "date": "2026-12-05",
+    "event": "Donore Harriers Jingle Bells 5k and family fun run 2026",
+    "series": "donore harriers jingle bells 5k and family fun run",
+    "race": "5km",
+    "time": "0:26:38",
+    "place": "1440",
+    "category": "M",
+    "cat_place": "",
+    "source": "raceresult",
+    "url": "https://my.raceresult.com/434359/results",
+    "highlights": []
+   },
+   {
     "date": "2026-11-07",
     "event": "Johnny McKenna Charity Run 2026",
     "series": "johnny mckenna charity run",
@@ -3407,9 +3621,9 @@
    }
   ],
   "name": "Robert Quaile",
-  "races": 2,
+  "races": 3,
   "first_seen": "2026-10-11",
-  "latest": "2026-11-07",
+  "latest": "2026-12-05",
   "highlights": []
  },
  "king roisin": {
@@ -3802,6 +4016,19 @@
  "conroy shaun": {
   "results": [
    {
+    "date": "2026-12-05",
+    "event": "Donore Harriers Jingle Bells 5k and family fun run 2026",
+    "series": "donore harriers jingle bells 5k and family fun run",
+    "race": "5km",
+    "time": "0:18:55",
+    "place": "367",
+    "category": "M",
+    "cat_place": "",
+    "source": "raceresult",
+    "url": "https://my.raceresult.com/434359/results",
+    "highlights": []
+   },
+   {
     "date": "2026-06-20",
     "event": "Michael Manning Memorial Dunshaughlin 10k 2026",
     "series": "michael manning memorial dunshaughlin 10k",
@@ -3829,9 +4056,9 @@
    }
   ],
   "name": "Shaun Conroy",
-  "races": 2,
+  "races": 3,
   "first_seen": "2026-05-19",
-  "latest": "2026-06-20",
+  "latest": "2026-12-05",
   "highlights": []
  },
  "odonnell shea": {

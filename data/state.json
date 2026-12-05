@@ -51,7 +51,7 @@
    }
   }
  },
- "last_run": "2026-12-05T08:57:17+00:00",
+ "last_run": "2026-12-05T17:53:20+00:00",
  "myrunresults": {
   "events": {
    "5900": {
@@ -3159,16 +3159,16 @@
     "via": "popupraces"
    },
    "434358": {
-    "checked": "2026-12-05T08:57",
+    "checked": "2026-12-05T17:53",
     "date": "2026-12-04",
     "ddac": 0,
     "name": "Medieval Mile Run 2026",
     "via": "popupraces"
    },
    "434359": {
-    "checked": "2026-12-05T08:57",
+    "checked": "2026-12-05T17:53",
     "date": "2026-12-05",
-    "ddac": 0,
+    "ddac": 14,
     "name": "Donore Harriers Jingle Bells 5k and family fun run 2026",
     "via": "popupraces"
    },
@@ -3215,7 +3215,7 @@
     "via": "raceresult"
    },
    "439101": {
-    "checked": "2026-12-05T08:57",
+    "checked": "2026-12-05T17:53",
     "date": "2026-12-05",
     "ddac": 0,
     "name": "The Pudding Run 2026",
