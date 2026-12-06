@@ -51,7 +51,7 @@
    }
   }
  },
- "last_run": "2026-12-05T23:57:10+00:00",
+ "last_run": "2026-12-06T07:00:53+00:00",
  "myrunresults": {
   "events": {
    "5900": {
@@ -1450,6 +1450,13 @@
     "name": "Fastnet Sprint Triathlon 2026",
     "via": "raceresult"
    },
+   "402206": {
+    "checked": "2026-12-06T07:00",
+    "date": "2026-12-06",
+    "ddac": 0,
+    "name": "Waterford Viking Marathon 2026",
+    "via": "raceresult"
+   },
    "402256": {
     "checked": "2026-11-20T17:36",
     "date": "2026-06-06",
@@ -1721,6 +1728,13 @@
     "date": "2026-06-20",
     "ddac": 0,
     "name": "Armagh Pike Kickers 2026\n\"Tri The Orchard 2026\"",
+    "via": "raceresult"
+   },
+   "407232": {
+    "checked": "2026-12-06T07:00",
+    "date": "2026-12-06",
+    "ddac": 0,
+    "name": "Triathlon",
     "via": "raceresult"
    },
    "407281": {
@@ -3123,6 +3137,13 @@
     "name": "Connaught Athletics Unevens & SNR League Rd 3",
     "via": "popupraces"
    },
+   "434124": {
+    "checked": "2026-12-06T07:00",
+    "date": "2026-12-06",
+    "ddac": 0,
+    "name": "Belleek 10km and 5km 2026",
+    "via": "raceresult"
+   },
    "434126": {
     "checked": "2026-11-20T17:08",
     "date": "2026-11-14",
@@ -3159,17 +3180,24 @@
     "via": "popupraces"
    },
    "434358": {
-    "checked": "2026-12-05T23:57",
+    "checked": "2026-12-06T07:00",
     "date": "2026-12-04",
     "ddac": 0,
     "name": "Medieval Mile Run 2026",
     "via": "popupraces"
    },
    "434359": {
-    "checked": "2026-12-05T23:57",
+    "checked": "2026-12-06T07:00",
     "date": "2026-12-05",
     "ddac": 14,
     "name": "Donore Harriers Jingle Bells 5k and family fun run 2026",
+    "via": "popupraces"
+   },
+   "434364": {
+    "checked": "2026-12-06T07:00",
+    "date": "2026-12-06",
+    "ddac": 0,
+    "name": "Gorey AC 5k Santa Dash 2026",
     "via": "popupraces"
    },
    "434417": {
@@ -3214,8 +3242,15 @@
     "name": "April Banks 5k & 3K 2026",
     "via": "raceresult"
    },
+   "438367": {
+    "checked": "2026-12-06T07:00",
+    "date": "2026-12-06",
+    "ddac": 0,
+    "name": "Border Half & 6mile",
+    "via": "raceresult"
+   },
    "439101": {
-    "checked": "2026-12-05T23:57",
+    "checked": "2026-12-06T07:00",
     "date": "2026-12-05",
     "ddac": 0,
     "name": "The Pudding Run 2026",
@@ -3308,6 +3343,7 @@
    "https://www.popupraces.ie/race/garrettstown-5-mile-2026/": "387311",
    "https://www.popupraces.ie/race/glencullen-5k-road-race-2026/": "421440",
    "https://www.popupraces.ie/race/google-5k-2026/": "423503",
+   "https://www.popupraces.ie/race/gorey-ac-5k-santa-dash-2026/": "434364",
    "https://www.popupraces.ie/race/gorey-night-run-2026/": "383162",
    "https://www.popupraces.ie/race/graiguecullen-5-10k-challenge-2026/": "384928",
    "https://www.popupraces.ie/race/great-gorey-run-2026/": "386140",
