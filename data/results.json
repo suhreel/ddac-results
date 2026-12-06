@@ -1490,7 +1490,7 @@
  },
  "43ca383283c80c3f": {
   "athlete": "Órán McArdle",
-  "cat_place": "163",
+  "cat_place": "164",
   "category": "",
   "club_raw": "Drogheda and District A.C.",
   "event_date": "2026-12-06",
@@ -1500,11 +1500,12 @@
   "first_seen": "2026-12-06T16:17:25+00:00",
   "key": "43ca383283c80c3f",
   "match": "confident",
-  "place": "163",
+  "place": "164",
   "race": "Novice Men",
-  "raw": "163 | Órán | MCARDLE | Drogheda and District A.C. | 00:28:53 |  | 163 | Novice Men",
+  "raw": "164 | Órán | MCARDLE | Drogheda and District A.C. | 00:28:53 |  | 164 | Novice Men",
   "source": "myrunresults",
   "time": "00:28:53",
+  "updated": "2026-12-06T22:50:54+00:00",
   "url": "https://www.myrunresults.com/events/123ie_national_novice_xc_2026/6231/results"
  },
  "4538d35b17e30f7e": {
