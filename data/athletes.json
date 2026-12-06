@@ -606,6 +606,19 @@
  "bobby daly": {
   "results": [
    {
+    "date": "2026-12-06",
+    "event": "123.ie National Uneven Ages XC 2026",
+    "series": "123 ie national uneven ages xc",
+    "race": "Boys U15",
+    "time": "00:13:20",
+    "place": "100",
+    "category": "",
+    "cat_place": "100",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/123ie_national_uneven_ages_xc_2026/6676/results",
+    "highlights": []
+   },
+   {
     "date": "2026-11-22",
     "event": "123.ie National Even U12 to U16 XC 2026",
     "series": "123 ie national even u12 to u16 xc",
@@ -633,9 +646,31 @@
    }
   ],
   "name": "Bobby Daly",
-  "races": 2,
+  "races": 3,
   "first_seen": "2026-11-07",
-  "latest": "2026-11-22",
+  "latest": "2026-12-06",
+  "highlights": []
+ },
+ "boris sipos": {
+  "results": [
+   {
+    "date": "2026-12-06",
+    "event": "Trasna Mondello 10k & Half Marathon",
+    "series": "trasna mondello 10k half marathon",
+    "race": "10k",
+    "time": "00:46:41",
+    "place": "197",
+    "category": "Male",
+    "cat_place": "197",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/trasna_mondello_10k__half_marathon/6343/results",
+    "highlights": []
+   }
+  ],
+  "name": "Boris Sipos",
+  "races": 1,
+  "first_seen": "2026-12-06",
+  "latest": "2026-12-06",
   "highlights": []
  },
  "brian carrig": {
@@ -790,6 +825,19 @@
  "bolton cian": {
   "results": [
    {
+    "date": "2026-12-06",
+    "event": "123.ie National Uneven Ages XC 2026",
+    "series": "123 ie national uneven ages xc",
+    "race": "Boys U13",
+    "time": "00:11:16",
+    "place": "168",
+    "category": "",
+    "cat_place": "168",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/123ie_national_uneven_ages_xc_2026/6676/results",
+    "highlights": []
+   },
+   {
     "date": "2026-11-22",
     "event": "123.ie National Even U12 to U16 XC 2026",
     "series": "123 ie national even u12 to u16 xc",
@@ -830,9 +878,9 @@
    }
   ],
   "name": "Cian Bolton",
-  "races": 3,
+  "races": 4,
   "first_seen": "2026-08-29",
-  "latest": "2026-11-22",
+  "latest": "2026-12-06",
   "highlights": []
  },
  "ciara o reilly": {
@@ -1131,6 +1179,19 @@
  "darragh minogue": {
   "results": [
    {
+    "date": "2026-12-06",
+    "event": "123.ie National Uneven Ages XC 2026",
+    "series": "123 ie national uneven ages xc",
+    "race": "Boys U13",
+    "time": "00:09:44",
+    "place": "104",
+    "category": "",
+    "cat_place": "104",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/123ie_national_uneven_ages_xc_2026/6676/results",
+    "highlights": []
+   },
+   {
     "date": "2026-11-22",
     "event": "123.ie National Even U12 to U16 XC 2026",
     "series": "123 ie national even u12 to u16 xc",
@@ -1171,9 +1232,9 @@
    }
   ],
   "name": "Darragh Minogue",
-  "races": 3,
+  "races": 4,
   "first_seen": "2026-08-29",
-  "latest": "2026-11-22",
+  "latest": "2026-12-06",
   "highlights": []
  },
  "david oneill": {
@@ -1223,6 +1284,19 @@
  "dearbhla johnston": {
   "results": [
    {
+    "date": "2026-12-06",
+    "event": "123.ie National Uneven Ages XC 2026",
+    "series": "123 ie national uneven ages xc",
+    "race": "Girls U13",
+    "time": "00:10:45",
+    "place": "137",
+    "category": "",
+    "cat_place": "137",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/123ie_national_uneven_ages_xc_2026/6676/results",
+    "highlights": []
+   },
+   {
     "date": "2026-11-28",
     "event": "Leinster XC Day 4 - Juv B & MXD RELAYS",
     "series": "leinster xc day 4 juv b mxd relays",
@@ -1263,9 +1337,9 @@
    }
   ],
   "name": "Dearbhla Johnston",
-  "races": 3,
+  "races": 4,
   "first_seen": "2026-11-07",
-  "latest": "2026-11-28",
+  "latest": "2026-12-06",
   "highlights": []
  },
  "eimear marron": {
@@ -1350,6 +1424,19 @@
  "emily garvey": {
   "results": [
    {
+    "date": "2026-12-06",
+    "event": "123.ie National Uneven Ages XC 2026",
+    "series": "123 ie national uneven ages xc",
+    "race": "Girls U15",
+    "time": "00:13:28",
+    "place": "25",
+    "category": "",
+    "cat_place": "25",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/123ie_national_uneven_ages_xc_2026/6676/results",
+    "highlights": []
+   },
+   {
     "date": "2026-11-22",
     "event": "123.ie National Even U12 to U16 XC 2026",
     "series": "123 ie national even u12 to u16 xc",
@@ -1377,9 +1464,9 @@
    }
   ],
   "name": "Emily Garvey",
-  "races": 2,
+  "races": 3,
   "first_seen": "2026-11-07",
-  "latest": "2026-11-22",
+  "latest": "2026-12-06",
   "highlights": []
  },
  "emmet steenson": {
@@ -1420,6 +1507,19 @@
  "cunningham eve": {
   "results": [
    {
+    "date": "2026-12-06",
+    "event": "123.ie National Uneven Ages XC 2026",
+    "series": "123 ie national uneven ages xc",
+    "race": "Girls U13",
+    "time": "00:10:33",
+    "place": "112",
+    "category": "",
+    "cat_place": "112",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/123ie_national_uneven_ages_xc_2026/6676/results",
+    "highlights": []
+   },
+   {
     "date": "2026-11-28",
     "event": "Leinster XC Day 4 - Juv B & MXD RELAYS",
     "series": "leinster xc day 4 juv b mxd relays",
@@ -1447,13 +1547,26 @@
    }
   ],
   "name": "Eve Cunningham",
-  "races": 2,
+  "races": 3,
   "first_seen": "2026-11-07",
-  "latest": "2026-11-28",
+  "latest": "2026-12-06",
   "highlights": []
  },
  "eve russell": {
   "results": [
+   {
+    "date": "2026-12-06",
+    "event": "123.ie National Uneven Ages XC 2026",
+    "series": "123 ie national uneven ages xc",
+    "race": "Girls U15",
+    "time": "00:14:40",
+    "place": "109",
+    "category": "",
+    "cat_place": "109",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/123ie_national_uneven_ages_xc_2026/6676/results",
+    "highlights": []
+   },
    {
     "date": "2026-11-28",
     "event": "Leinster XC Day 4 - Juv B & MXD RELAYS",
@@ -1484,9 +1597,9 @@
    }
   ],
   "name": "Eve Russell",
-  "races": 2,
+  "races": 3,
   "first_seen": "2026-11-07",
-  "latest": "2026-11-28",
+  "latest": "2026-12-06",
   "highlights": [
    "3rd overall — Leinster XC Day 4 - Juv B & MXD RELAYS (2026-11-28)"
   ]
@@ -2651,6 +2764,19 @@
  "kostik maximilian": {
   "results": [
    {
+    "date": "2026-12-06",
+    "event": "123.ie National Uneven Ages XC 2026",
+    "series": "123 ie national uneven ages xc",
+    "race": "Boys U17",
+    "time": "00:18:47",
+    "place": "143",
+    "category": "",
+    "cat_place": "143",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/123ie_national_uneven_ages_xc_2026/6676/results",
+    "highlights": []
+   },
+   {
     "date": "2026-11-07",
     "event": "Leinster Senior, Juvenile Uneven Ages",
     "series": "leinster senior juvenile uneven ages",
@@ -2665,13 +2791,26 @@
    }
   ],
   "name": "Maximilian Kostik",
-  "races": 1,
+  "races": 2,
   "first_seen": "2026-11-07",
-  "latest": "2026-11-07",
+  "latest": "2026-12-06",
   "highlights": []
  },
  "jacob mia": {
   "results": [
+   {
+    "date": "2026-12-06",
+    "event": "123.ie National Novice XC 2026",
+    "series": "123 ie national novice xc",
+    "race": "Novice Women",
+    "time": "00:16:53",
+    "place": "47",
+    "category": "",
+    "cat_place": "47",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/123ie_national_novice_xc_2026/6231/results",
+    "highlights": []
+   },
    {
     "date": "2026-11-07",
     "event": "Leinster Senior, Juvenile Uneven Ages",
@@ -2713,9 +2852,9 @@
    }
   ],
   "name": "Mia Jacob",
-  "races": 3,
+  "races": 4,
   "first_seen": "2026-02-01",
-  "latest": "2026-11-07",
+  "latest": "2026-12-06",
   "highlights": []
  },
  "egan michelle": {
@@ -2826,6 +2965,19 @@
  "foley nessa": {
   "results": [
    {
+    "date": "2026-12-06",
+    "event": "123.ie National Uneven Ages XC 2026",
+    "series": "123 ie national uneven ages xc",
+    "race": "Girls U15",
+    "time": "00:16:09",
+    "place": "163",
+    "category": "",
+    "cat_place": "163",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/123ie_national_uneven_ages_xc_2026/6676/results",
+    "highlights": []
+   },
+   {
     "date": "2026-11-28",
     "event": "Leinster XC Day 4 - Juv B & MXD RELAYS",
     "series": "leinster xc day 4 juv b mxd relays",
@@ -2853,9 +3005,9 @@
    }
   ],
   "name": "Nessa Foley",
-  "races": 2,
+  "races": 3,
   "first_seen": "2026-11-07",
-  "latest": "2026-11-28",
+  "latest": "2026-12-06",
   "highlights": []
  },
  "donnelly niall": {
@@ -3105,6 +3257,19 @@
  "mcardle oisin": {
   "results": [
    {
+    "date": "2026-12-06",
+    "event": "123.ie National Uneven Ages XC 2026",
+    "series": "123 ie national uneven ages xc",
+    "race": "Boys U19",
+    "time": "00:23:58",
+    "place": "97",
+    "category": "",
+    "cat_place": "97",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/123ie_national_uneven_ages_xc_2026/6676/results",
+    "highlights": []
+   },
+   {
     "date": "2026-11-07",
     "event": "Johnny McKenna Charity Run 2026",
     "series": "johnny mckenna charity run",
@@ -3121,9 +3286,9 @@
    }
   ],
   "name": "Oisín Mc Ardle",
-  "races": 1,
+  "races": 2,
   "first_seen": "2026-11-07",
-  "latest": "2026-11-07",
+  "latest": "2026-12-06",
   "highlights": [
    "2nd MU18 — Johnny McKenna Charity Run 2026 (2026-11-07)"
   ]
@@ -4270,6 +4435,19 @@
  "nuri yasaman": {
   "results": [
    {
+    "date": "2026-12-06",
+    "event": "123.ie National Uneven Ages XC 2026",
+    "series": "123 ie national uneven ages xc",
+    "race": "Girls U15",
+    "time": "00:14:55",
+    "place": "126",
+    "category": "",
+    "cat_place": "126",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/123ie_national_uneven_ages_xc_2026/6676/results",
+    "highlights": []
+   },
+   {
     "date": "2026-11-28",
     "event": "Leinster XC Day 4 - Juv B & MXD RELAYS",
     "series": "leinster xc day 4 juv b mxd relays",
@@ -4299,9 +4477,9 @@
    }
   ],
   "name": "Yasaman Nuri",
-  "races": 2,
+  "races": 3,
   "first_seen": "2026-11-07",
-  "latest": "2026-11-28",
+  "latest": "2026-12-06",
   "highlights": [
    "1st overall — Leinster XC Day 4 - Juv B & MXD RELAYS (2026-11-28)"
   ]
@@ -4326,6 +4504,28 @@
   "races": 1,
   "first_seen": "2026-05-19",
   "latest": "2026-05-19",
+  "highlights": []
+ },
+ "mcardle oran": {
+  "results": [
+   {
+    "date": "2026-12-06",
+    "event": "123.ie National Novice XC 2026",
+    "series": "123 ie national novice xc",
+    "race": "Novice Men",
+    "time": "00:28:53",
+    "place": "163",
+    "category": "",
+    "cat_place": "163",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/123ie_national_novice_xc_2026/6231/results",
+    "highlights": []
+   }
+  ],
+  "name": "Órán McArdle",
+  "races": 1,
+  "first_seen": "2026-12-06",
+  "latest": "2026-12-06",
   "highlights": []
  }
 }
