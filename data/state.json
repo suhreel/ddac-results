@@ -51,7 +51,7 @@
    }
   }
  },
- "last_run": "2026-12-13T07:56:35+00:00",
+ "last_run": "2026-12-13T23:40:14+00:00",
  "myrunresults": {
   "events": {
    "5900": {
@@ -2566,7 +2566,7 @@
     "via": "raceresult"
    },
    "415674": {
-    "checked": "2026-12-13T07:56",
+    "checked": "2026-12-13T23:40",
     "date": "2026-12-12",
     "ddac": 0,
     "name": "Tri Lakes 1/2 Marathon & 10k  2026",
@@ -3259,10 +3259,17 @@
     "via": "popupraces"
    },
    "434419": {
-    "checked": "2026-12-13T07:56",
+    "checked": "2026-12-13T23:40",
     "date": "2026-12-12",
     "ddac": 0,
     "name": "Wicklow Santa Dash 5k/10k run/walk 2026",
+    "via": "popupraces"
+   },
+   "434420": {
+    "checked": "2026-12-13T23:40",
+    "date": "2026-12-13",
+    "ddac": 0,
+    "name": "Run Run Rudolph \u2013 5K, 10K & Half Marathon 2026",
     "via": "popupraces"
    },
    "434958": {
@@ -3315,14 +3322,14 @@
     "via": "raceresult"
    },
    "440036": {
-    "checked": "2026-12-13T07:56",
+    "checked": "2026-12-13T23:40",
     "date": "2026-12-12",
     "ddac": 0,
     "name": "Canicross Finnamore Day 1",
     "via": "raceresult"
    },
    "440039": {
-    "checked": "2026-12-13T07:56",
+    "checked": "2026-12-13T23:40",
     "date": "2026-12-13",
     "ddac": 0,
     "name": "Canicross Finnamore Day 2",
@@ -3526,6 +3533,7 @@
    "https://www.popupraces.ie/race/roscommon-primary-schools-xc-2026/": "419218",
    "https://www.popupraces.ie/race/royal-canal-run-longford-2026/": "394859",
    "https://www.popupraces.ie/race/run-for-cuan-2026/": "410423",
+   "https://www.popupraces.ie/race/run-run-rudolph-5k-10k-half-marathon-2026/": "434420",
    "https://www.popupraces.ie/race/run-run-rudolph-community-family-christmas-walk-run-2026/": "",
    "https://www.popupraces.ie/race/run-the-line-2026/": "433668",
    "https://www.popupraces.ie/race/sallins-community-run-5k-10k-2026/": "430955",
