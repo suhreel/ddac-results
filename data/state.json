@@ -51,7 +51,7 @@
    }
   }
  },
- "last_run": "2026-12-15T08:28:35+00:00",
+ "last_run": "2026-12-16T03:57:26+00:00",
  "myrunresults": {
   "events": {
    "5900": {
@@ -2566,7 +2566,7 @@
     "via": "raceresult"
    },
    "415674": {
-    "checked": "2026-12-15T08:28",
+    "checked": "2026-12-16T03:57",
     "date": "2026-12-12",
     "ddac": 0,
     "name": "Tri Lakes 1/2 Marathon & 10k  2026",
@@ -3259,14 +3259,14 @@
     "via": "popupraces"
    },
    "434419": {
-    "checked": "2026-12-15T08:28",
+    "checked": "2026-12-16T03:57",
     "date": "2026-12-12",
     "ddac": 0,
     "name": "Wicklow Santa Dash 5k/10k run/walk 2026",
     "via": "popupraces"
    },
    "434420": {
-    "checked": "2026-12-15T08:28",
+    "checked": "2026-12-16T03:57",
     "date": "2026-12-13",
     "ddac": 0,
     "name": "Run Run Rudolph \u2013 5K, 10K & Half Marathon 2026",
@@ -3322,21 +3322,21 @@
     "via": "raceresult"
    },
    "440036": {
-    "checked": "2026-12-15T08:28",
+    "checked": "2026-12-16T03:57",
     "date": "2026-12-12",
     "ddac": 0,
     "name": "Canicross Finnamore Day 1",
     "via": "raceresult"
    },
    "440039": {
-    "checked": "2026-12-15T08:28",
+    "checked": "2026-12-16T03:57",
     "date": "2026-12-13",
     "ddac": 0,
     "name": "Canicross Finnamore Day 2",
     "via": "raceresult"
    },
    "440127": {
-    "checked": "2026-12-15T08:28",
+    "checked": "2026-12-16T03:57",
     "date": "2026-12-14",
     "ddac": 0,
     "name": "The 2026 Core Shankill GAA Reindeer Race 5K",
