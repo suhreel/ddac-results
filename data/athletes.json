@@ -345,6 +345,28 @@
   "latest": "2026-12-05",
   "highlights": []
  },
+ "andrew breach": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:19:21",
+    "place": "109",
+    "category": "M50",
+    "cat_place": "10",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "Andrew Breach",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
+  "highlights": []
+ },
  "andy mcdonnell": {
   "results": [
    {
@@ -392,6 +414,19 @@
  "anna bolton marie": {
   "results": [
    {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:32:37",
+    "place": "670",
+    "category": "F40",
+    "cat_place": "78",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   },
+   {
     "date": "2026-08-29",
     "event": "Monasterboice 5k 2026",
     "series": "monasterboice 5k",
@@ -419,13 +454,26 @@
    }
   ],
   "name": "Anna Marie Bolton",
-  "races": 2,
+  "races": 3,
   "first_seen": "2026-07-03",
-  "latest": "2026-08-29",
+  "latest": "2026-12-20",
   "highlights": []
  },
  "austin mccann": {
   "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:19:27",
+    "place": "113",
+    "category": "M40",
+    "cat_place": "19",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   },
    {
     "date": "2026-07-03",
     "event": "Dublin Graded Meet 6 2026",
@@ -454,9 +502,9 @@
    }
   ],
   "name": "Austin McCann",
-  "races": 2,
+  "races": 3,
   "first_seen": "2026-05-03",
-  "latest": "2026-07-03",
+  "latest": "2026-12-20",
   "highlights": []
  },
  "barney flannery": {
@@ -606,6 +654,19 @@
  "bobby daly": {
   "results": [
    {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:24:55",
+    "place": "360",
+    "category": "MU18",
+    "cat_place": "40",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   },
+   {
     "date": "2026-12-06",
     "event": "123.ie National Uneven Ages XC 2026",
     "series": "123 ie national uneven ages xc",
@@ -646,9 +707,9 @@
    }
   ],
   "name": "Bobby Daly",
-  "races": 3,
+  "races": 4,
   "first_seen": "2026-11-07",
-  "latest": "2026-12-06",
+  "latest": "2026-12-20",
   "highlights": []
  },
  "boris sipos": {
@@ -778,8 +839,43 @@
   "latest": "2026-06-20",
   "highlights": []
  },
+ "bridget purdy": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:26:39",
+    "place": "421",
+    "category": "FS",
+    "cat_place": "45",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "Bridget Purdy",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
+  "highlights": []
+ },
  "catherine guilfoyle": {
   "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:29:18",
+    "place": "573",
+    "category": "FS",
+    "cat_place": "81",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   },
    {
     "date": "2026-07-03",
     "event": "B5 Bettystown 5K 2026",
@@ -795,9 +891,9 @@
    }
   ],
   "name": "Catherine Guilfoyle",
-  "races": 1,
+  "races": 2,
   "first_seen": "2026-07-03",
-  "latest": "2026-07-03",
+  "latest": "2026-12-20",
   "highlights": []
  },
  "christopher keenan": {
@@ -940,6 +1036,28 @@
   "latest": "2026-11-07",
   "highlights": []
  },
+ "ciara wilkinson": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:31:25",
+    "place": "644",
+    "category": "F50",
+    "cat_place": "36",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "Ciara Wilkinson",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
+  "highlights": []
+ },
  "colin cuffe": {
   "results": [
    {
@@ -1000,6 +1118,19 @@
  "colin griffin": {
   "results": [
    {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:21:19",
+    "place": "197",
+    "category": "MS",
+    "cat_place": "83",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   },
+   {
     "date": "2026-11-07",
     "event": "Johnny McKenna Charity Run 2026",
     "series": "johnny mckenna charity run",
@@ -1027,9 +1158,9 @@
    }
   ],
   "name": "Colin Griffin",
-  "races": 2,
+  "races": 3,
   "first_seen": "2026-09-20",
-  "latest": "2026-11-07",
+  "latest": "2026-12-20",
   "highlights": []
  },
  "colin leonard": {
@@ -1082,6 +1213,21 @@
  },
  "conor cooney": {
   "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:24:53",
+    "place": "353",
+    "category": "M70",
+    "cat_place": "3",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": [
+     "3rd M70"
+    ]
+   },
    {
     "date": "2026-10-11",
     "event": "FASN 5K Run 2026",
@@ -1149,9 +1295,33 @@
    }
   ],
   "name": "Conor Cooney",
-  "races": 5,
+  "races": 6,
   "first_seen": "2026-05-19",
-  "latest": "2026-10-11",
+  "latest": "2026-12-20",
+  "highlights": [
+   "3rd M70 — Drogheda Christmas 5k 2026 (2026-12-20)"
+  ]
+ },
+ "cormac russell": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:23:41",
+    "place": "300",
+    "category": "MU21",
+    "cat_place": "11",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "Cormac Russell",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
   "highlights": []
  },
  "dale thornton": {
@@ -1235,6 +1405,28 @@
   "races": 4,
   "first_seen": "2026-08-29",
   "latest": "2026-12-06",
+  "highlights": []
+ },
+ "bolton david": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:31:59",
+    "place": "664",
+    "category": "M40",
+    "cat_place": "106",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "David Bolton",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
   "highlights": []
  },
  "david oneill": {
@@ -1340,6 +1532,50 @@
   "races": 4,
   "first_seen": "2026-11-07",
   "latest": "2026-12-06",
+  "highlights": []
+ },
+ "dominic mcneill": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:31:39",
+    "place": "639",
+    "category": "MU18",
+    "cat_place": "61",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "Dominic McNeill",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
+  "highlights": []
+ },
+ "armada dylan": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:19:27",
+    "place": "115",
+    "category": "MU18",
+    "cat_place": "14",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "Dylan Armada",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
   "highlights": []
  },
  "eimear marron": {
@@ -1555,6 +1791,19 @@
  "eve russell": {
   "results": [
    {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:21:44",
+    "place": "209",
+    "category": "FU18",
+    "cat_place": "5",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   },
+   {
     "date": "2026-12-06",
     "event": "123.ie National Uneven Ages XC 2026",
     "series": "123 ie national uneven ages xc",
@@ -1597,9 +1846,9 @@
    }
   ],
   "name": "Eve Russell",
-  "races": 3,
+  "races": 4,
   "first_seen": "2026-11-07",
-  "latest": "2026-12-06",
+  "latest": "2026-12-20",
   "highlights": [
    "3rd overall — Leinster XC Day 4 - Juv B & MXD RELAYS (2026-11-28)"
   ]
@@ -1651,6 +1900,19 @@
  "brady frank": {
   "results": [
    {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:28:29",
+    "place": "499",
+    "category": "M70",
+    "cat_place": "4",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   },
+   {
     "date": "2026-12-05",
     "event": "Donore Harriers Jingle Bells 5k and family fun run 2026",
     "series": "donore harriers jingle bells 5k and family fun run",
@@ -1678,9 +1940,9 @@
    }
   ],
   "name": "Frank Brady",
-  "races": 2,
+  "races": 3,
   "first_seen": "2026-11-07",
-  "latest": "2026-12-05",
+  "latest": "2026-12-20",
   "highlights": []
  },
  "bruce gavin": {
@@ -1823,6 +2085,28 @@
   "latest": "2026-05-03",
   "highlights": []
  },
+ "coyle gina": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:31:25",
+    "place": "641",
+    "category": "F40",
+    "cat_place": "73",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "Gina Coyle",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
+  "highlights": []
+ },
  "dillon helen": {
   "results": [
    {
@@ -1880,6 +2164,28 @@
   "latest": "2026-02-01",
   "highlights": []
  },
+ "henry mcneill": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:26:19",
+    "place": "406",
+    "category": "MU18",
+    "cat_place": "46",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "Henry McNeill",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
+  "highlights": []
+ },
  "delaney ian": {
   "results": [
    {
@@ -1905,6 +2211,19 @@
  "ian reilly": {
   "results": [
    {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:20:56",
+    "place": "172",
+    "category": "M40",
+    "cat_place": "32",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   },
+   {
     "date": "2026-11-07",
     "event": "Johnny McKenna Charity Run 2026",
     "series": "johnny mckenna charity run",
@@ -1919,9 +2238,9 @@
    }
   ],
   "name": "Ian Reilly",
-  "races": 1,
+  "races": 2,
   "first_seen": "2026-11-07",
-  "latest": "2026-11-07",
+  "latest": "2026-12-20",
   "highlights": []
  },
  "agostino ilario": {
@@ -2032,6 +2351,28 @@
   "races": 1,
   "first_seen": "2026-05-31",
   "latest": "2026-05-31",
+  "highlights": []
+ },
+ "carroll joe": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:23:01",
+    "place": "273",
+    "category": "M40",
+    "cat_place": "52",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "Joe Carroll",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
   "highlights": []
  },
  "hammel joe": {
@@ -2148,6 +2489,50 @@
   "latest": "2026-02-14",
   "highlights": []
  },
+ "jolene matthews": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:36:19",
+    "place": "767",
+    "category": "F40",
+    "cat_place": "107",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "Jolene Matthews",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
+  "highlights": []
+ },
+ "cormican josh": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:19:38",
+    "place": "123",
+    "category": "MS",
+    "cat_place": "52",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "Josh Cormican",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
+  "highlights": []
+ },
  "delaney karen": {
   "results": [
    {
@@ -2253,6 +2638,28 @@
    "1st FU18 — Johnny McKenna Charity Run 2026 (2026-11-07)"
   ]
  },
+ "kellie winters": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:29:10",
+    "place": "567",
+    "category": "FS",
+    "cat_place": "78",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "Kellie Winters",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
+  "highlights": []
+ },
  "connor kerry o": {
   "results": [
    {
@@ -2273,6 +2680,28 @@
   "races": 1,
   "first_seen": "2026-12-05",
   "latest": "2026-12-05",
+  "highlights": []
+ },
+ "kerry oconnor": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:27:02",
+    "place": "436",
+    "category": "F50",
+    "cat_place": "17",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "Kerry O'Connor",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
   "highlights": []
  },
  "farrell liam": {
@@ -2475,6 +2904,19 @@
  "louise mccann": {
   "results": [
    {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:27:29",
+    "place": "478",
+    "category": "F40",
+    "cat_place": "39",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   },
+   {
     "date": "2026-07-03",
     "event": "B5 Bettystown 5K 2026",
     "series": "b5 bettystown 5k",
@@ -2489,9 +2931,9 @@
    }
   ],
   "name": "Louise McCann",
-  "races": 1,
+  "races": 2,
   "first_seen": "2026-07-03",
-  "latest": "2026-07-03",
+  "latest": "2026-12-20",
   "highlights": []
  },
  "louise mcgovern": {
@@ -2564,6 +3006,28 @@
   "latest": "2026-12-05",
   "highlights": []
  },
+ "margarita vaitkute": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:28:37",
+    "place": "515",
+    "category": "FS",
+    "cat_place": "63",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "Margarita Vaitkute",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
+  "highlights": []
+ },
  "agrios mark": {
   "results": [
    {
@@ -2619,6 +3083,28 @@
   "races": 2,
   "first_seen": "2026-06-20",
   "latest": "2026-07-03",
+  "highlights": []
+ },
+ "martin russell": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:19:44",
+    "place": "131",
+    "category": "MS",
+    "cat_place": "57",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "Martin Russell",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
   "highlights": []
  },
  "flanagan mary": {
@@ -2799,6 +3285,19 @@
  "jacob mia": {
   "results": [
    {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:19:16",
+    "place": "102",
+    "category": "FS",
+    "cat_place": "7",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   },
+   {
     "date": "2026-12-06",
     "event": "123.ie National Novice XC 2026",
     "series": "123 ie national novice xc",
@@ -2852,9 +3351,9 @@
    }
   ],
   "name": "Mia Jacob",
-  "races": 4,
+  "races": 5,
   "first_seen": "2026-02-01",
-  "latest": "2026-12-06",
+  "latest": "2026-12-20",
   "highlights": []
  },
  "egan michelle": {
@@ -3135,6 +3634,21 @@
  "nuala reilly": {
   "results": [
    {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:25:02",
+    "place": "358",
+    "category": "F70",
+    "cat_place": "1",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": [
+     "1st F70"
+    ]
+   },
+   {
     "date": "2026-12-05",
     "event": "Donore Harriers Jingle Bells 5k and family fun run 2026",
     "series": "donore harriers jingle bells 5k and family fun run",
@@ -3227,10 +3741,12 @@
    }
   ],
   "name": "Nuala Reilly",
-  "races": 7,
+  "races": 8,
   "first_seen": "2026-02-01",
-  "latest": "2026-12-05",
-  "highlights": []
+  "latest": "2026-12-20",
+  "highlights": [
+   "1st F70 — Drogheda Christmas 5k 2026 (2026-12-20)"
+  ]
  },
  "nuala reily": {
   "results": [
@@ -3256,6 +3772,19 @@
  },
  "mcardle oisin": {
   "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:22:04",
+    "place": "230",
+    "category": "MU18",
+    "cat_place": "30",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   },
    {
     "date": "2026-12-06",
     "event": "123.ie National Uneven Ages XC 2026",
@@ -3285,10 +3814,10 @@
     ]
    }
   ],
-  "name": "Oisín Mc Ardle",
-  "races": 2,
+  "name": "Oisín McArdle",
+  "races": 3,
   "first_seen": "2026-11-07",
-  "latest": "2026-12-06",
+  "latest": "2026-12-20",
   "highlights": [
    "2nd MU18 — Johnny McKenna Charity Run 2026 (2026-11-07)"
   ]
@@ -3468,6 +3997,28 @@
   "latest": "2026-07-31",
   "highlights": []
  },
+ "ardle mac paul": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:33:45",
+    "place": "689",
+    "category": "M60",
+    "cat_place": "22",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "Paul Mac Ardle",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
+  "highlights": []
+ },
  "paul reilly": {
   "results": [
    {
@@ -3493,6 +4044,19 @@
  "paul russell": {
   "results": [
    {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:21:44",
+    "place": "213",
+    "category": "M40",
+    "cat_place": "43",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   },
+   {
     "date": "2026-08-29",
     "event": "Monasterboice 5k 2026",
     "series": "monasterboice 5k",
@@ -3507,9 +4071,9 @@
    }
   ],
   "name": "Paul Russell",
-  "races": 1,
+  "races": 2,
   "first_seen": "2026-08-29",
-  "latest": "2026-08-29",
+  "latest": "2026-12-20",
   "highlights": []
  },
  "paul smith": {
@@ -3549,6 +4113,19 @@
  },
  "paul stuart": {
   "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:27:57",
+    "place": "484",
+    "category": "M40",
+    "cat_place": "84",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   },
    {
     "date": "2026-07-03",
     "event": "Dublin Graded Meet 6 2026",
@@ -3592,9 +4169,9 @@
    }
   ],
   "name": "Paul Stuart",
-  "races": 3,
+  "races": 4,
   "first_seen": "2026-05-03",
-  "latest": "2026-07-03",
+  "latest": "2026-12-20",
   "highlights": [
    "3rd in 400m Men Grade D — Dublin Graded Meet 3 2026 (2026-05-20)"
   ]
@@ -3707,6 +4284,21 @@
  "keane robbie": {
   "results": [
    {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:17:23",
+    "place": "39",
+    "category": "M40",
+    "cat_place": "2",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": [
+     "2nd M40"
+    ]
+   },
+   {
     "date": "2026-07-03",
     "event": "Dublin Graded Meet 6 2026",
     "series": "dublin graded meet 6",
@@ -3736,10 +4328,11 @@
    }
   ],
   "name": "Robbie Keane",
-  "races": 2,
+  "races": 3,
   "first_seen": "2026-06-14",
-  "latest": "2026-07-03",
+  "latest": "2026-12-20",
   "highlights": [
+   "2nd M40 — Drogheda Christmas 5k 2026 (2026-12-20)",
    "3rd in 1500m Men Grade C — Dublin Graded Meet 6 2026 (2026-07-03)"
   ]
  },
@@ -3816,6 +4409,19 @@
  "mcgeough roisin": {
   "results": [
    {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:23:30",
+    "place": "298",
+    "category": "F40",
+    "cat_place": "11",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   },
+   {
     "date": "2026-11-07",
     "event": "Johnny McKenna Charity Run 2026",
     "series": "johnny mckenna charity run",
@@ -3855,10 +4461,10 @@
     "highlights": []
    }
   ],
-  "name": "Roisin Mc Geough",
-  "races": 3,
+  "name": "Roisin McGeough",
+  "races": 4,
   "first_seen": "2026-07-03",
-  "latest": "2026-11-07",
+  "latest": "2026-12-20",
   "highlights": []
  },
  "nolan ruaidhri": {
@@ -3982,6 +4588,19 @@
  "raschupkin sergii": {
   "results": [
    {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:16:05",
+    "place": "7",
+    "category": "MS",
+    "cat_place": "6",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   },
+   {
     "date": "2026-11-07",
     "event": "Johnny McKenna Charity Run 2026",
     "series": "johnny mckenna charity run",
@@ -4052,9 +4671,9 @@
    }
   ],
   "name": "Sergii Raschupkin",
-  "races": 5,
+  "races": 6,
   "first_seen": "2026-02-01",
-  "latest": "2026-11-07",
+  "latest": "2026-12-20",
   "highlights": [
    "1st overall — Streets of Athboy 5k 2026 (2026-07-31)",
    "1st overall — B5 Bettystown 5K 2026 (2026-07-03)"
@@ -4178,8 +4797,43 @@
   "latest": "2026-05-19",
   "highlights": []
  },
+ "shane smyth": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:20:43",
+    "place": "199",
+    "category": "MS",
+    "cat_place": "84",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "Shane Smyth",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
+  "highlights": []
+ },
  "conroy shaun": {
   "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:18:52",
+    "place": "87",
+    "category": "MS",
+    "cat_place": "42",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   },
    {
     "date": "2026-12-05",
     "event": "Donore Harriers Jingle Bells 5k and family fun run 2026",
@@ -4221,13 +4875,28 @@
    }
   ],
   "name": "Shaun Conroy",
-  "races": 3,
+  "races": 4,
   "first_seen": "2026-05-19",
-  "latest": "2026-12-05",
+  "latest": "2026-12-20",
   "highlights": []
  },
  "odonnell shea": {
   "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:15:55",
+    "place": "5",
+    "category": "MU21",
+    "cat_place": "1",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": [
+     "1st MU21"
+    ]
+   },
    {
     "date": "2026-11-22",
     "event": "123.ie National U18 & U20 XC 2026",
@@ -4243,9 +4912,33 @@
    }
   ],
   "name": "Shea O'Donnell",
-  "races": 1,
+  "races": 2,
   "first_seen": "2026-11-22",
-  "latest": "2026-11-22",
+  "latest": "2026-12-20",
+  "highlights": [
+   "1st MU21 — Drogheda Christmas 5k 2026 (2026-12-20)"
+  ]
+ },
+ "kinsella siobhan": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:26:43",
+    "place": "446",
+    "category": "F50",
+    "cat_place": "18",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "Siobhán Kinsella",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
   "highlights": []
  },
  "hetherington sophie": {
@@ -4432,6 +5125,50 @@
   "latest": "2026-07-03",
   "highlights": []
  },
+ "mchugh thomas": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:18:30",
+    "place": "75",
+    "category": "MU18",
+    "cat_place": "12",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "Thomas McHugh",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
+  "highlights": []
+ },
+ "hartwick tony": {
+  "results": [
+   {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:42:32",
+    "place": "814",
+    "category": "M60",
+    "cat_place": "24",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   }
+  ],
+  "name": "Tony Hartwick",
+  "races": 1,
+  "first_seen": "2026-12-20",
+  "latest": "2026-12-20",
+  "highlights": []
+ },
  "nuri yasaman": {
   "results": [
    {
@@ -4509,6 +5246,19 @@
  "mcardle oran": {
   "results": [
    {
+    "date": "2026-12-20",
+    "event": "Drogheda Christmas 5k 2026",
+    "series": "drogheda christmas 5k",
+    "race": "5k",
+    "time": "00:20:25",
+    "place": "158",
+    "category": "MU21",
+    "cat_place": "8",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results",
+    "highlights": []
+   },
+   {
     "date": "2026-12-06",
     "event": "123.ie National Novice XC 2026",
     "series": "123 ie national novice xc",
@@ -4523,9 +5273,9 @@
    }
   ],
   "name": "Órán McArdle",
-  "races": 1,
+  "races": 2,
   "first_seen": "2026-12-06",
-  "latest": "2026-12-06",
+  "latest": "2026-12-20",
   "highlights": []
  }
 }
