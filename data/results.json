@@ -293,11 +293,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "0ab201b300825480",
   "match": "confident",
-  "place": "814",
+  "place": "817",
   "race": "5k",
-  "raw": "814 | Tony | HARTWICK | Drogheda and District A.C. | 00:42:32 | M60 | 24 | 5k",
+  "raw": "817 | Tony | HARTWICK | Drogheda and District A.C. | 00:42:32 | M60 | 24 | 5k",
   "source": "myrunresults",
   "time": "00:42:32",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "0b1ed6d28b916c41": {
@@ -497,11 +498,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "1853e59e911986c2",
   "match": "confident",
-  "place": "353",
+  "place": "355",
   "race": "5k",
-  "raw": "353 | Conor | COONEY | Drogheda and District A.C. | 00:24:53 | M70 | 3 | 5k",
+  "raw": "355 | Conor | COONEY | Drogheda and District A.C. | 00:24:53 | M70 | 3 | 5k",
   "source": "myrunresults",
   "time": "00:24:53",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "1909e3037afbf66b": {
@@ -947,11 +949,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "2aca71fc98d0574e",
   "match": "confident",
-  "place": "109",
+  "place": "110",
   "race": "5k",
-  "raw": "109 | Andrew | BREACH | Drogheda and District A.C. | 00:19:21 | M50 | 10 | 5k",
+  "raw": "110 | Andrew | BREACH | Drogheda and District A.C. | 00:19:21 | M50 | 10 | 5k",
   "source": "myrunresults",
   "time": "00:19:21",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "2c4d38e208ac76ed": {
@@ -1008,11 +1011,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "2ce412971f4eee4e",
   "match": "confident",
-  "place": "499",
+  "place": "501",
   "race": "5k",
-  "raw": "499 | Frank | BRADY | Drogheda and District A.C. | 00:28:29 | M70 | 4 | 5k",
+  "raw": "501 | Frank | BRADY | Drogheda and District A.C. | 00:28:29 | M70 | 4 | 5k",
   "source": "myrunresults",
   "time": "00:28:29",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "2ceb3c270094ada3": {
@@ -1097,7 +1101,7 @@
  },
  "30c099e67021e4d4": {
   "athlete": "Martin Russell",
-  "cat_place": "57",
+  "cat_place": "58",
   "category": "MS",
   "club_raw": "Drogheda and District A.C.",
   "event_date": "2026-12-20",
@@ -1107,11 +1111,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "30c099e67021e4d4",
   "match": "confident",
-  "place": "131",
+  "place": "132",
   "race": "5k",
-  "raw": "131 | Martin | RUSSELL | Drogheda and District A.C. | 00:19:44 | MS | 57 | 5k",
+  "raw": "132 | Martin | RUSSELL | Drogheda and District A.C. | 00:19:44 | MS | 58 | 5k",
   "source": "myrunresults",
   "time": "00:19:44",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "31add0fdc7d9320c": {
@@ -1147,11 +1152,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "322772d98c151c05",
   "match": "confident",
-  "place": "689",
+  "place": "691",
   "race": "5k",
-  "raw": "689 | Paul | MAC ARDLE | Drogheda and District A.C. | 00:33:45 | M60 | 22 | 5k",
+  "raw": "691 | Paul | MAC ARDLE | Drogheda and District A.C. | 00:33:45 | M60 | 22 | 5k",
   "source": "myrunresults",
   "time": "00:33:45",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "3255179a8540c0a7": {
@@ -1267,11 +1273,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "36d8e83969c13906",
   "match": "confident",
-  "place": "641",
+  "place": "643",
   "race": "5k",
-  "raw": "641 | Gina | COYLE | Drogheda and District A.C. | 00:31:25 | F40 | 73 | 5k",
+  "raw": "643 | Gina | COYLE | Drogheda and District A.C. | 00:31:25 | F40 | 73 | 5k",
   "source": "myrunresults",
   "time": "00:31:25",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "377944d7ba605621": {
@@ -1347,11 +1354,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "382de1947cea0426",
   "match": "confident",
-  "place": "767",
+  "place": "770",
   "race": "5k",
-  "raw": "767 | Jolene | MATTHEWS | Drogheda and District A.C. | 00:36:19 | F40 | 107 | 5k",
+  "raw": "770 | Jolene | MATTHEWS | Drogheda and District A.C. | 00:36:19 | F40 | 107 | 5k",
   "source": "myrunresults",
   "time": "00:36:19",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "3abee1d9cd3830e9": {
@@ -1457,7 +1465,7 @@
  },
  "3f2142c98463808a": {
   "athlete": "Joe Carroll",
-  "cat_place": "52",
+  "cat_place": "53",
   "category": "M40",
   "club_raw": "Drogheda and District A.C.",
   "event_date": "2026-12-20",
@@ -1467,11 +1475,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "3f2142c98463808a",
   "match": "confident",
-  "place": "273",
+  "place": "275",
   "race": "5k",
-  "raw": "273 | Joe | CARROLL | Drogheda and District A.C. | 00:23:01 | M40 | 52 | 5k",
+  "raw": "275 | Joe | CARROLL | Drogheda and District A.C. | 00:23:01 | M40 | 53 | 5k",
   "source": "myrunresults",
   "time": "00:23:01",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "3f99ad9de0bb1daf": {
@@ -1507,11 +1516,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "3fbcbdc3d3d0628e",
   "match": "confident",
-  "place": "298",
+  "place": "300",
   "race": "5k",
-  "raw": "298 | Roisin | MCGEOUGH | Drogheda and District A.C. | 00:23:30 | F40 | 11 | 5k",
+  "raw": "300 | Roisin | MCGEOUGH | Drogheda and District A.C. | 00:23:30 | F40 | 11 | 5k",
   "source": "myrunresults",
   "time": "00:23:30",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "40157c16d975e535": {
@@ -1874,11 +1884,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "49e27887f888bd37",
   "match": "confident",
-  "place": "567",
+  "place": "569",
   "race": "5k",
-  "raw": "567 | Kellie | WINTERS | Drogheda and District A.C. | 00:29:10 | FS | 78 | 5k",
+  "raw": "569 | Kellie | WINTERS | Drogheda and District A.C. | 00:29:10 | FS | 78 | 5k",
   "source": "myrunresults",
   "time": "00:29:10",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "4a936a658ea0aa9c": {
@@ -2076,11 +2087,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "4f050fc0bd5a58b3",
   "match": "confident",
-  "place": "515",
+  "place": "517",
   "race": "5k",
-  "raw": "515 | Margarita | VAITKUTE | Drogheda and District A.C. | 00:28:37 | FS | 63 | 5k",
+  "raw": "517 | Margarita | VAITKUTE | Drogheda and District A.C. | 00:28:37 | FS | 63 | 5k",
   "source": "myrunresults",
   "time": "00:28:37",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "4f22402af50a7529": {
@@ -2663,11 +2675,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "6333e3591ba77523",
   "match": "confident",
-  "place": "360",
+  "place": "362",
   "race": "5k",
-  "raw": "360 | Bobby | DALY | Drogheda and District A.C. | 00:24:55 | MU18 | 40 | 5k",
+  "raw": "362 | Bobby | DALY | Drogheda and District A.C. | 00:24:55 | MU18 | 40 | 5k",
   "source": "myrunresults",
   "time": "00:24:55",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "653be59893318153": {
@@ -2682,11 +2695,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "653be59893318153",
   "match": "confident",
-  "place": "573",
+  "place": "575",
   "race": "5k",
-  "raw": "573 | Catherine | GUILFOYLE | Drogheda and District A.C. | 00:29:18 | FS | 81 | 5k",
+  "raw": "575 | Catherine | GUILFOYLE | Drogheda and District A.C. | 00:29:18 | FS | 81 | 5k",
   "source": "myrunresults",
   "time": "00:29:18",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "655fd19c349df3ec": {
@@ -2823,11 +2837,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "6a82835f22a1380e",
   "match": "confident",
-  "place": "639",
+  "place": "641",
   "race": "5k",
-  "raw": "639 | Dominic | MCNEILL | Drogheda and District A.C. | 00:31:39 | MU18 | 61 | 5k",
+  "raw": "641 | Dominic | MCNEILL | Drogheda and District A.C. | 00:31:39 | MU18 | 61 | 5k",
   "source": "myrunresults",
   "time": "00:31:39",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "6b865d4124f4d1f6": {
@@ -2922,11 +2937,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "6e20f89cbb1c786e",
   "match": "confident",
-  "place": "478",
+  "place": "480",
   "race": "5k",
-  "raw": "478 | Louise | MCCANN | Drogheda and District A.C. | 00:27:29 | F40 | 39 | 5k",
+  "raw": "480 | Louise | MCCANN | Drogheda and District A.C. | 00:27:29 | F40 | 39 | 5k",
   "source": "myrunresults",
   "time": "00:27:29",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "700d535de2b77e62": {
@@ -2992,7 +3008,7 @@
  },
  "75634b904fbeec68": {
   "athlete": "Shaun Conroy",
-  "cat_place": "42",
+  "cat_place": "43",
   "category": "MS",
   "club_raw": "Drogheda and District A.C.",
   "event_date": "2026-12-20",
@@ -3002,11 +3018,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "75634b904fbeec68",
   "match": "confident",
-  "place": "87",
+  "place": "88",
   "race": "5k",
-  "raw": "87 | Shaun | CONROY | Drogheda and District A.C. | 00:18:52 | MS | 42 | 5k",
+  "raw": "88 | Shaun | CONROY | Drogheda and District A.C. | 00:18:52 | MS | 43 | 5k",
   "source": "myrunresults",
   "time": "00:18:52",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "769c620580f2ca38": {
@@ -3082,11 +3099,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "7a1bfa308d41d804",
   "match": "confident",
-  "place": "102",
+  "place": "103",
   "race": "5k",
-  "raw": "102 | Mia | JACOB | Drogheda and District A.C. | 00:19:16 | FS | 7 | 5k",
+  "raw": "103 | Mia | JACOB | Drogheda and District A.C. | 00:19:16 | FS | 7 | 5k",
   "source": "myrunresults",
   "time": "00:19:16",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "7a42ed8cbd28279d": {
@@ -3160,11 +3178,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "80d2d78cd136f6e8",
   "match": "confident",
-  "place": "436",
+  "place": "438",
   "race": "5k",
-  "raw": "436 | Kerry | O'CONNOR | Drogheda and District A.C. | 00:27:02 | F50 | 17 | 5k",
+  "raw": "438 | Kerry | O'CONNOR | Drogheda and District A.C. | 00:27:02 | F50 | 17 | 5k",
   "source": "myrunresults",
   "time": "00:27:02",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "80ed3a8f8c79fd85": {
@@ -3408,11 +3427,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "8d0157f1e507c3f7",
   "match": "confident",
-  "place": "421",
+  "place": "423",
   "race": "5k",
-  "raw": "421 | Bridget | PURDY | Drogheda and District A.C. | 00:26:39 | FS | 45 | 5k",
+  "raw": "423 | Bridget | PURDY | Drogheda and District A.C. | 00:26:39 | FS | 45 | 5k",
   "source": "myrunresults",
   "time": "00:26:39",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "8def043a85c06476": {
@@ -3549,11 +3569,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "952a8160a174efaf",
   "match": "confident",
-  "place": "230",
+  "place": "231",
   "race": "5k",
-  "raw": "230 | Oisín | MCARDLE | Drogheda and District A.C. | 00:22:04 | MU18 | 30 | 5k",
+  "raw": "231 | Oisín | MCARDLE | Drogheda and District A.C. | 00:22:04 | MU18 | 30 | 5k",
   "source": "myrunresults",
   "time": "00:22:04",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "95b0901574387913": {
@@ -3764,11 +3785,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "a0ef3bcb3037b1f6",
   "match": "confident",
-  "place": "446",
+  "place": "448",
   "race": "5k",
-  "raw": "446 | Siobhán | KINSELLA | Drogheda and District A.C. | 00:26:43 | F50 | 18 | 5k",
+  "raw": "448 | Siobhán | KINSELLA | Drogheda and District A.C. | 00:26:43 | F50 | 18 | 5k",
   "source": "myrunresults",
   "time": "00:26:43",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "a1caf869d3686b90": {
@@ -3802,11 +3824,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "a3f302a92d080bab",
   "match": "confident",
-  "place": "670",
+  "place": "672",
   "race": "5k",
-  "raw": "670 | Anna Marie | BOLTON | Drogheda and District A.C. | 00:32:37 | F40 | 78 | 5k",
+  "raw": "672 | Anna Marie | BOLTON | Drogheda and District A.C. | 00:32:37 | F40 | 78 | 5k",
   "source": "myrunresults",
   "time": "00:32:37",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "a41d6377c210c477": {
@@ -3882,11 +3905,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "a69651f8ccdead3c",
   "match": "confident",
-  "place": "158",
+  "place": "159",
   "race": "5k",
-  "raw": "158 | Órán | MCARDLE | Drogheda and District A.C. | 00:20:25 | MU21 | 8 | 5k",
+  "raw": "159 | Órán | MCARDLE | Drogheda and District A.C. | 00:20:25 | MU21 | 8 | 5k",
   "source": "myrunresults",
   "time": "00:20:25",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "a718be367998e991": {
@@ -3962,11 +3986,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "ab31b371ee74c624",
   "match": "confident",
-  "place": "300",
+  "place": "302",
   "race": "5k",
-  "raw": "300 | Cormac | RUSSELL | Drogheda and District A.C. | 00:23:41 | MU21 | 11 | 5k",
+  "raw": "302 | Cormac | RUSSELL | Drogheda and District A.C. | 00:23:41 | MU21 | 11 | 5k",
   "source": "myrunresults",
   "time": "00:23:41",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "acbd0bf5e1155c14": {
@@ -3981,11 +4006,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "acbd0bf5e1155c14",
   "match": "confident",
-  "place": "406",
+  "place": "408",
   "race": "5k",
-  "raw": "406 | Henry | MCNEILL | Drogheda and District A.C. | 00:26:19 | MU18 | 46 | 5k",
+  "raw": "408 | Henry | MCNEILL | Drogheda and District A.C. | 00:26:19 | MU18 | 46 | 5k",
   "source": "myrunresults",
   "time": "00:26:19",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "ad3eb0832a951161": {
@@ -4019,11 +4045,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "ae2fcfebaccc488f",
   "match": "confident",
-  "place": "358",
+  "place": "360",
   "race": "5k",
-  "raw": "358 | Nuala | REILLY | Drogheda and District A.C. | 00:25:02 | F70 | 1 | 5k",
+  "raw": "360 | Nuala | REILLY | Drogheda and District A.C. | 00:25:02 | F70 | 1 | 5k",
   "source": "myrunresults",
   "time": "00:25:02",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "ae780001cd304de9": {
@@ -4320,7 +4347,7 @@
  },
  "bacc20fe2e8617b4": {
   "athlete": "Shane Smyth",
-  "cat_place": "84",
+  "cat_place": "85",
   "category": "MS",
   "club_raw": "Drogheda and District A.C.",
   "event_date": "2026-12-20",
@@ -4330,11 +4357,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "bacc20fe2e8617b4",
   "match": "confident",
-  "place": "199",
+  "place": "200",
   "race": "5k",
-  "raw": "199 | Shane | SMYTH | Drogheda and District A.C. | 00:20:43 | MS | 84 | 5k",
+  "raw": "200 | Shane | SMYTH | Drogheda and District A.C. | 00:20:43 | MS | 85 | 5k",
   "source": "myrunresults",
   "time": "00:20:43",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "bc77dde18c4d4ae1": {
@@ -4440,7 +4468,7 @@
  },
  "c355451f6c4b2651": {
   "athlete": "Paul Stuart",
-  "cat_place": "84",
+  "cat_place": "85",
   "category": "M40",
   "club_raw": "Drogheda and District A.C.",
   "event_date": "2026-12-20",
@@ -4450,11 +4478,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "c355451f6c4b2651",
   "match": "confident",
-  "place": "484",
+  "place": "486",
   "race": "5k",
-  "raw": "484 | Paul | STUART | Drogheda and District A.C. | 00:27:57 | M40 | 84 | 5k",
+  "raw": "486 | Paul | STUART | Drogheda and District A.C. | 00:27:57 | M40 | 85 | 5k",
   "source": "myrunresults",
   "time": "00:27:57",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "c36647e54d43686c": {
@@ -4501,7 +4530,7 @@
  },
  "c49a5f6ec30cd2c0": {
   "athlete": "David Bolton",
-  "cat_place": "106",
+  "cat_place": "107",
   "category": "M40",
   "club_raw": "Drogheda and District A.C.",
   "event_date": "2026-12-20",
@@ -4511,11 +4540,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "c49a5f6ec30cd2c0",
   "match": "confident",
-  "place": "664",
+  "place": "666",
   "race": "5k",
-  "raw": "664 | David | BOLTON | Drogheda and District A.C. | 00:31:59 | M40 | 106 | 5k",
+  "raw": "666 | David | BOLTON | Drogheda and District A.C. | 00:31:59 | M40 | 107 | 5k",
   "source": "myrunresults",
   "time": "00:31:59",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "c4f2e6a8917aeccf": {
@@ -4530,11 +4560,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "c4f2e6a8917aeccf",
   "match": "confident",
-  "place": "644",
+  "place": "646",
   "race": "5k",
-  "raw": "644 | Ciara | WILKINSON | Drogheda and District A.C. | 00:31:25 | F50 | 36 | 5k",
+  "raw": "646 | Ciara | WILKINSON | Drogheda and District A.C. | 00:31:25 | F50 | 36 | 5k",
   "source": "myrunresults",
   "time": "00:31:25",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "c5aa583283d3ab6a": {
@@ -4633,11 +4664,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "c97c1f9ece17bcdb",
   "match": "confident",
-  "place": "113",
+  "place": "114",
   "race": "5k",
-  "raw": "113 | Austin | MCCANN | Drogheda and District A.C. | 00:19:27 | M40 | 19 | 5k",
+  "raw": "114 | Austin | MCCANN | Drogheda and District A.C. | 00:19:27 | M40 | 19 | 5k",
   "source": "myrunresults",
   "time": "00:19:27",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "ca105687312a7e9b": {
@@ -4951,11 +4983,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "d76564bde023b464",
   "match": "confident",
-  "place": "172",
+  "place": "173",
   "race": "5k",
-  "raw": "172 | Ian | REILLY | Drogheda and District A.C. | 00:20:56 | M40 | 32 | 5k",
+  "raw": "173 | Ian | REILLY | Drogheda and District A.C. | 00:20:56 | M40 | 32 | 5k",
   "source": "myrunresults",
   "time": "00:20:56",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "dae5019f075dafa9": {
@@ -5136,11 +5169,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "e29a1e052c299de8",
   "match": "confident",
-  "place": "115",
+  "place": "116",
   "race": "5k",
-  "raw": "115 | Dylan | ARMADA | Drogheda and District A.C. | 00:19:27 | MU18 | 14 | 5k",
+  "raw": "116 | Dylan | ARMADA | Drogheda and District A.C. | 00:19:27 | MU18 | 14 | 5k",
   "source": "myrunresults",
   "time": "00:19:27",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "e2ba401663dac8a3": {
@@ -5279,11 +5313,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "e89859aeeb7130b1",
   "match": "confident",
-  "place": "209",
+  "place": "210",
   "race": "5k",
-  "raw": "209 | Eve | RUSSEĹL | Drogheda and District A.C. | 00:21:44 | FU18 | 5 | 5k",
+  "raw": "210 | Eve | RUSSEĹL | Drogheda and District A.C. | 00:21:44 | FU18 | 5 | 5k",
   "source": "myrunresults",
   "time": "00:21:44",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "e8fa730c999cb907": {
@@ -5525,11 +5560,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "f147a9a56274ef98",
   "match": "confident",
-  "place": "213",
+  "place": "214",
   "race": "5k",
-  "raw": "213 | Paul | RUSSELL | Drogheda and District A.C. | 00:21:44 | M40 | 43 | 5k",
+  "raw": "214 | Paul | RUSSELL | Drogheda and District A.C. | 00:21:44 | M40 | 43 | 5k",
   "source": "myrunresults",
   "time": "00:21:44",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "f281ff2e727a298e": {
@@ -5595,7 +5631,7 @@
  },
  "f3c93e162e5b1536": {
   "athlete": "Josh Cormican",
-  "cat_place": "52",
+  "cat_place": "53",
   "category": "MS",
   "club_raw": "Drogheda and District A.C.",
   "event_date": "2026-12-20",
@@ -5605,11 +5641,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "f3c93e162e5b1536",
   "match": "confident",
-  "place": "123",
+  "place": "124",
   "race": "5k",
-  "raw": "123 | Josh | CORMICAN | Drogheda and District A.C. | 00:19:38 | MS | 52 | 5k",
+  "raw": "124 | Josh | CORMICAN | Drogheda and District A.C. | 00:19:38 | MS | 53 | 5k",
   "source": "myrunresults",
   "time": "00:19:38",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "f52998b8ec0aca8b": {
@@ -5898,7 +5935,7 @@
  },
  "fd15e6fbb75fce49": {
   "athlete": "Colin Griffin",
-  "cat_place": "83",
+  "cat_place": "84",
   "category": "MS",
   "club_raw": "Drogheda and District A.C.",
   "event_date": "2026-12-20",
@@ -5908,11 +5945,12 @@
   "first_seen": "2026-12-20T12:52:41+00:00",
   "key": "fd15e6fbb75fce49",
   "match": "confident",
-  "place": "197",
+  "place": "198",
   "race": "5k",
-  "raw": "197 | Colin | GRIFFIN | Drogheda and District A.C. | 00:21:19 | MS | 83 | 5k",
+  "raw": "198 | Colin | GRIFFIN | Drogheda and District A.C. | 00:21:19 | MS | 84 | 5k",
   "source": "myrunresults",
   "time": "00:21:19",
+  "updated": "2026-12-20T17:40:13+00:00",
   "url": "https://www.myrunresults.com/events/drogheda_christmas_5k_2026/6233/results"
  },
  "fd1aed1bf302d8a2": {
