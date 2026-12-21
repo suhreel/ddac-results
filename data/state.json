@@ -51,7 +51,7 @@
    }
   }
  },
- "last_run": "2026-12-21T12:51:33+00:00",
+ "last_run": "2026-12-21T21:37:37+00:00",
  "myrunresults": {
   "events": {
    "5900": {
@@ -85,13 +85,13 @@
     "name": "123.ie National Novice XC 2026"
    },
    "6232": {
-    "checked": "2026-12-21T12:51",
+    "checked": "2026-12-21T21:37",
     "date": "2026-12-20",
     "ddac": 0,
     "name": "World Race Walking Tour & 123.Ie National Champs 2026"
    },
    "6233": {
-    "checked": "2026-12-21T12:51",
+    "checked": "2026-12-21T21:37",
     "date": "2026-12-20",
     "ddac": 42,
     "name": "Drogheda Christmas 5k 2026"
@@ -3355,14 +3355,14 @@
     "via": "raceresult"
    },
    "440582": {
-    "checked": "2026-12-21T12:51",
+    "checked": "2026-12-21T21:37",
     "date": "2026-12-20",
     "ddac": 0,
     "name": "Santa Run Ennis",
     "via": "raceresult"
    },
    "441096": {
-    "checked": "2026-12-21T12:51",
+    "checked": "2026-12-21T21:37",
     "date": "2026-12-20",
     "ddac": 0,
     "name": "Glenstal 5K 2026",
