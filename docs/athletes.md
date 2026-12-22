@@ -1,6 +1,6 @@
 # DDAC Athletes
 
-_Auto-generated 2026-12-22 from the results database. 151 athletes. Highlights are podium and category podium finishes taken straight from official results; nothing here is a PB claim._
+_Auto-generated 2026-12-22 from the results database. 152 athletes. Highlights are podium and category podium finishes taken straight from official results; nothing here is a PB claim._
 
 | Athlete | Races | First seen | Latest | Highlights |
 |---|---|---|---|---|
@@ -136,6 +136,7 @@ _Auto-generated 2026-12-22 from the results database. 151 athletes. Highlights a
 | Ruaidhri Nolan | 1 | 2026-07-03 | 2026-07-03 |  |
 | Sarah Monaghan | 3 | 2026-07-03 | 2026-11-07 |  |
 | Seamus Roe | 3 | 2026-02-01 | 2026-07-31 |  |
+| Sean Black | 1 | 2026-12-20 | 2026-12-20 |  |
 | Sergii Raschupkin | 6 | 2026-02-01 | 2026-12-20 | 1st overall — Streets of Athboy 5k 2026 (2026-07-31); 1st overall — B5 Bettystown 5K 2026 (2026-07-03) |
 | Seán Monaghan | 1 | 2026-08-29 | 2026-08-29 |  |
 | Shane Larkin | 5 | 2026-06-12 | 2026-11-07 |  |
