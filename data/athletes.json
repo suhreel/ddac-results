@@ -153,6 +153,28 @@
   "latest": "2026-08-29",
   "highlights": []
  },
+ "aisling reilly": {
+  "results": [
+   {
+    "date": "2026-12-27",
+    "event": "Rita & Robbie Christmas 5K 2026",
+    "series": "rita robbie christmas 5k",
+    "race": "5k",
+    "time": "00:25:30",
+    "place": "222",
+    "category": "FS",
+    "cat_place": "18",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/rita__robbie_christmas_5k_2026/6487/results",
+    "highlights": []
+   }
+  ],
+  "name": "Aisling Reilly",
+  "races": 1,
+  "first_seen": "2026-12-27",
+  "latest": "2026-12-27",
+  "highlights": []
+ },
  "alan floyd": {
   "results": [
    {
@@ -577,6 +599,28 @@
   "latest": "2026-07-03",
   "highlights": []
  },
+ "barry stevenson": {
+  "results": [
+   {
+    "date": "2026-12-27",
+    "event": "Rita & Robbie Christmas 5K 2026",
+    "series": "rita robbie christmas 5k",
+    "race": "5k",
+    "time": "00:18:57",
+    "place": "51",
+    "category": "M50",
+    "cat_place": "7",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/rita__robbie_christmas_5k_2026/6487/results",
+    "highlights": []
+   }
+  ],
+  "name": "Barry Stevenson",
+  "races": 1,
+  "first_seen": "2026-12-27",
+  "latest": "2026-12-27",
+  "highlights": []
+ },
  "barry sullivan": {
   "results": [
    {
@@ -734,8 +778,47 @@
   "latest": "2026-12-06",
   "highlights": []
  },
+ "brenda kirwan": {
+  "results": [
+   {
+    "date": "2026-12-27",
+    "event": "Rita & Robbie Christmas 5K 2026",
+    "series": "rita robbie christmas 5k",
+    "race": "5k",
+    "time": "00:26:35",
+    "place": "258",
+    "category": "F60",
+    "cat_place": "1",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/rita__robbie_christmas_5k_2026/6487/results",
+    "highlights": [
+     "1st F60"
+    ]
+   }
+  ],
+  "name": "Brenda Kirwan",
+  "races": 1,
+  "first_seen": "2026-12-27",
+  "latest": "2026-12-27",
+  "highlights": [
+   "1st F60 — Rita & Robbie Christmas 5K 2026 (2026-12-27)"
+  ]
+ },
  "brian carrig": {
   "results": [
+   {
+    "date": "2026-12-27",
+    "event": "Rita & Robbie Christmas 5K 2026",
+    "series": "rita robbie christmas 5k",
+    "race": "5k",
+    "time": "00:19:54",
+    "place": "68",
+    "category": "M50",
+    "cat_place": "13",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/rita__robbie_christmas_5k_2026/6487/results",
+    "highlights": []
+   },
    {
     "date": "2026-08-29",
     "event": "Monasterboice 5k 2026",
@@ -764,9 +847,9 @@
    }
   ],
   "name": "Brian Carrig",
-  "races": 2,
+  "races": 3,
   "first_seen": "2026-07-03",
-  "latest": "2026-08-29",
+  "latest": "2026-12-27",
   "highlights": []
  },
  "brian guilfoyle": {
@@ -1214,6 +1297,21 @@
  "conor cooney": {
   "results": [
    {
+    "date": "2026-12-27",
+    "event": "Rita & Robbie Christmas 5K 2026",
+    "series": "rita robbie christmas 5k",
+    "race": "5k",
+    "time": "00:25:24",
+    "place": "216",
+    "category": "M70",
+    "cat_place": "2",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/rita__robbie_christmas_5k_2026/6487/results",
+    "highlights": [
+     "2nd M70"
+    ]
+   },
+   {
     "date": "2026-12-20",
     "event": "Drogheda Christmas 5k 2026",
     "series": "drogheda christmas 5k",
@@ -1295,10 +1393,11 @@
    }
   ],
   "name": "Conor Cooney",
-  "races": 6,
+  "races": 7,
   "first_seen": "2026-05-19",
-  "latest": "2026-12-20",
+  "latest": "2026-12-27",
   "highlights": [
+   "2nd M70 — Rita & Robbie Christmas 5K 2026 (2026-12-27)",
    "3rd M70 — Drogheda Christmas 5k 2026 (2026-12-20)"
   ]
  },
@@ -1322,6 +1421,28 @@
   "races": 1,
   "first_seen": "2026-12-20",
   "latest": "2026-12-20",
+  "highlights": []
+ },
+ "daisy monaghan": {
+  "results": [
+   {
+    "date": "2026-12-27",
+    "event": "Rita & Robbie Christmas 5K 2026",
+    "series": "rita robbie christmas 5k",
+    "race": "5k",
+    "time": "00:32:11",
+    "place": "408",
+    "category": "FJ",
+    "cat_place": "20",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/rita__robbie_christmas_5k_2026/6487/results",
+    "highlights": []
+   }
+  ],
+  "name": "Daisy Monaghan",
+  "races": 1,
+  "first_seen": "2026-12-27",
+  "latest": "2026-12-27",
   "highlights": []
  },
  "dale thornton": {
@@ -2378,6 +2499,19 @@
  "hammel joe": {
   "results": [
    {
+    "date": "2026-12-27",
+    "event": "Rita & Robbie Christmas 5K 2026",
+    "series": "rita robbie christmas 5k",
+    "race": "5k",
+    "time": "00:19:36",
+    "place": "61",
+    "category": "M50",
+    "cat_place": "10",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/rita__robbie_christmas_5k_2026/6487/results",
+    "highlights": []
+   },
+   {
     "date": "2026-05-19",
     "event": "The Bob Heffernan and Mary Hanley 5k 2026",
     "series": "the bob heffernan and mary hanley 5k",
@@ -2405,9 +2539,9 @@
    }
   ],
   "name": "Joe Hammel",
-  "races": 2,
+  "races": 3,
   "first_seen": "2026-02-01",
-  "latest": "2026-05-19",
+  "latest": "2026-12-27",
   "highlights": []
  },
  "john perkins": {
@@ -2707,6 +2841,19 @@
  "farrell liam": {
   "results": [
    {
+    "date": "2026-12-27",
+    "event": "Rita & Robbie Christmas 5K 2026",
+    "series": "rita robbie christmas 5k",
+    "race": "5k",
+    "time": "00:26:16",
+    "place": "238",
+    "category": "M50",
+    "cat_place": "27",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/rita__robbie_christmas_5k_2026/6487/results",
+    "highlights": []
+   },
+   {
     "date": "2026-07-31",
     "event": "Streets of Athboy 5k 2026",
     "series": "streets of athboy 5k",
@@ -2721,9 +2868,9 @@
    }
   ],
   "name": "Liam Farrell",
-  "races": 1,
+  "races": 2,
   "first_seen": "2026-07-31",
-  "latest": "2026-07-31",
+  "latest": "2026-12-27",
   "highlights": []
  },
  "liam mulligan": {
@@ -3381,6 +3528,19 @@
  "mike staunton": {
   "results": [
    {
+    "date": "2026-12-27",
+    "event": "Rita & Robbie Christmas 5K 2026",
+    "series": "rita robbie christmas 5k",
+    "race": "5k",
+    "time": "00:26:20",
+    "place": "245",
+    "category": "M60",
+    "cat_place": "9",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/rita__robbie_christmas_5k_2026/6487/results",
+    "highlights": []
+   },
+   {
     "date": "2026-07-03",
     "event": "B5 Bettystown 5K 2026",
     "series": "b5 bettystown 5k",
@@ -3434,9 +3594,9 @@
    }
   ],
   "name": "Mike Staunton",
-  "races": 4,
+  "races": 5,
   "first_seen": "2026-01-11",
-  "latest": "2026-07-03",
+  "latest": "2026-12-27",
   "highlights": []
  },
  "morgan reid": {
@@ -3634,6 +3794,21 @@
  "nuala reilly": {
   "results": [
    {
+    "date": "2026-12-27",
+    "event": "Rita & Robbie Christmas 5K 2026",
+    "series": "rita robbie christmas 5k",
+    "race": "5k",
+    "time": "00:25:07",
+    "place": "207",
+    "category": "F70",
+    "cat_place": "1",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/rita__robbie_christmas_5k_2026/6487/results",
+    "highlights": [
+     "1st F70"
+    ]
+   },
+   {
     "date": "2026-12-20",
     "event": "Drogheda Christmas 5k 2026",
     "series": "drogheda christmas 5k",
@@ -3741,10 +3916,11 @@
    }
   ],
   "name": "Nuala Reilly",
-  "races": 8,
+  "races": 9,
   "first_seen": "2026-02-01",
-  "latest": "2026-12-20",
+  "latest": "2026-12-27",
   "highlights": [
+   "1st F70 — Rita & Robbie Christmas 5K 2026 (2026-12-27)",
    "1st F70 — Drogheda Christmas 5k 2026 (2026-12-20)"
   ]
  },
@@ -4227,6 +4403,19 @@
  "hoey raymond": {
   "results": [
    {
+    "date": "2026-12-27",
+    "event": "Rita & Robbie Christmas 5K 2026",
+    "series": "rita robbie christmas 5k",
+    "race": "5k",
+    "time": "00:29:47",
+    "place": "358",
+    "category": "M70",
+    "cat_place": "5",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/rita__robbie_christmas_5k_2026/6487/results",
+    "highlights": []
+   },
+   {
     "date": "2026-10-11",
     "event": "FASN 5K Run 2026",
     "series": "fasn 5k run",
@@ -4241,9 +4430,9 @@
    }
   ],
   "name": "Raymond Hoey",
-  "races": 1,
+  "races": 2,
   "first_seen": "2026-10-11",
-  "latest": "2026-10-11",
+  "latest": "2026-12-27",
   "highlights": []
  },
  "farrell robbie": {
@@ -4409,6 +4598,19 @@
  "mcgeough roisin": {
   "results": [
    {
+    "date": "2026-12-27",
+    "event": "Rita & Robbie Christmas 5K 2026",
+    "series": "rita robbie christmas 5k",
+    "race": "5k",
+    "time": "00:23:11",
+    "place": "163",
+    "category": "F40",
+    "cat_place": "19",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/rita__robbie_christmas_5k_2026/6487/results",
+    "highlights": []
+   },
+   {
     "date": "2026-12-20",
     "event": "Drogheda Christmas 5k 2026",
     "series": "drogheda christmas 5k",
@@ -4462,9 +4664,9 @@
    }
   ],
   "name": "Roisin McGeough",
-  "races": 4,
+  "races": 5,
   "first_seen": "2026-07-03",
-  "latest": "2026-12-20",
+  "latest": "2026-12-27",
   "highlights": []
  },
  "nolan ruaidhri": {
@@ -4491,6 +4693,19 @@
  },
  "monaghan sarah": {
   "results": [
+   {
+    "date": "2026-12-27",
+    "event": "Rita & Robbie Christmas 5K 2026",
+    "series": "rita robbie christmas 5k",
+    "race": "5k",
+    "time": "00:32:49",
+    "place": "411",
+    "category": "F40",
+    "cat_place": "71",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/rita__robbie_christmas_5k_2026/6487/results",
+    "highlights": []
+   },
    {
     "date": "2026-11-07",
     "event": "Johnny McKenna Charity Run 2026",
@@ -4532,9 +4747,9 @@
    }
   ],
   "name": "Sarah Monaghan",
-  "races": 3,
+  "races": 4,
   "first_seen": "2026-07-03",
-  "latest": "2026-11-07",
+  "latest": "2026-12-27",
   "highlights": []
  },
  "roe seamus": {
@@ -4609,6 +4824,19 @@
  },
  "raschupkin sergii": {
   "results": [
+   {
+    "date": "2026-12-27",
+    "event": "Rita & Robbie Christmas 5K 2026",
+    "series": "rita robbie christmas 5k",
+    "race": "5k",
+    "time": "00:16:05",
+    "place": "8",
+    "category": "MS",
+    "cat_place": "6",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/rita__robbie_christmas_5k_2026/6487/results",
+    "highlights": []
+   },
    {
     "date": "2026-12-20",
     "event": "Drogheda Christmas 5k 2026",
@@ -4693,9 +4921,9 @@
    }
   ],
   "name": "Sergii Raschupkin",
-  "races": 6,
+  "races": 7,
   "first_seen": "2026-02-01",
-  "latest": "2026-12-20",
+  "latest": "2026-12-27",
   "highlights": [
    "1st overall — Streets of Athboy 5k 2026 (2026-07-31)",
    "1st overall — B5 Bettystown 5K 2026 (2026-07-03)"
@@ -4723,8 +4951,43 @@
   "latest": "2026-08-29",
   "highlights": []
  },
+ "monaghan og sean": {
+  "results": [
+   {
+    "date": "2026-12-27",
+    "event": "Rita & Robbie Christmas 5K 2026",
+    "series": "rita robbie christmas 5k",
+    "race": "5k",
+    "time": "00:28:59",
+    "place": "318",
+    "category": "MJ",
+    "cat_place": "40",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/rita__robbie_christmas_5k_2026/6487/results",
+    "highlights": []
+   }
+  ],
+  "name": "Seán Óg Monaghan",
+  "races": 1,
+  "first_seen": "2026-12-27",
+  "latest": "2026-12-27",
+  "highlights": []
+ },
  "larkin shane": {
   "results": [
+   {
+    "date": "2026-12-27",
+    "event": "Rita & Robbie Christmas 5K 2026",
+    "series": "rita robbie christmas 5k",
+    "race": "5k",
+    "time": "00:19:02",
+    "place": "52",
+    "category": "M50",
+    "cat_place": "8",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/rita__robbie_christmas_5k_2026/6487/results",
+    "highlights": []
+   },
    {
     "date": "2026-11-07",
     "event": "Johnny McKenna Charity Run 2026",
@@ -4792,9 +5055,9 @@
    }
   ],
   "name": "Shane Larkin",
-  "races": 5,
+  "races": 6,
   "first_seen": "2026-06-12",
-  "latest": "2026-11-07",
+  "latest": "2026-12-27",
   "highlights": []
  },
  "russell shane": {
