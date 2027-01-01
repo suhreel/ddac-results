@@ -2499,6 +2499,19 @@
  "hammel joe": {
   "results": [
    {
+    "date": "2027-01-01",
+    "event": "Tom Brennan Memorial 5K 2027",
+    "series": "tom brennan memorial 5k",
+    "race": "5k",
+    "time": "00:19:58",
+    "place": "204",
+    "category": "M50",
+    "cat_place": "7",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/tom_brennan_memorial_5k_2027/6484/results",
+    "highlights": []
+   },
+   {
     "date": "2026-12-27",
     "event": "Rita & Robbie Christmas 5K 2026",
     "series": "rita robbie christmas 5k",
@@ -2539,13 +2552,52 @@
    }
   ],
   "name": "Joe Hammel",
-  "races": 3,
+  "races": 4,
   "first_seen": "2026-02-01",
-  "latest": "2026-12-27",
+  "latest": "2027-01-01",
   "highlights": []
+ },
+ "cooper john": {
+  "results": [
+   {
+    "date": "2027-01-01",
+    "event": "Tom Brennan Memorial 5K 2027",
+    "series": "tom brennan memorial 5k",
+    "race": "5k",
+    "time": "00:19:37",
+    "place": "180",
+    "category": "M55",
+    "cat_place": "2",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/tom_brennan_memorial_5k_2027/6484/results",
+    "highlights": [
+     "2nd M55"
+    ]
+   }
+  ],
+  "name": "John Cooper",
+  "races": 1,
+  "first_seen": "2027-01-01",
+  "latest": "2027-01-01",
+  "highlights": [
+   "2nd M55 — Tom Brennan Memorial 5K 2027 (2027-01-01)"
+  ]
  },
  "john perkins": {
   "results": [
+   {
+    "date": "2027-01-01",
+    "event": "Tom Brennan Memorial 5K 2027",
+    "series": "tom brennan memorial 5k",
+    "race": "5k",
+    "time": "00:18:50",
+    "place": "148",
+    "category": "M45",
+    "cat_place": "13",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/tom_brennan_memorial_5k_2027/6484/results",
+    "highlights": []
+   },
    {
     "date": "2026-07-03",
     "event": "B5 Bettystown 5K 2026",
@@ -2574,9 +2626,9 @@
    }
   ],
   "name": "John Perkins",
-  "races": 2,
+  "races": 3,
   "first_seen": "2026-02-01",
-  "latest": "2026-07-03",
+  "latest": "2027-01-01",
   "highlights": []
  },
  "breen johnny": {
@@ -3301,6 +3353,21 @@
  "leech mary": {
   "results": [
    {
+    "date": "2027-01-01",
+    "event": "Tom Brennan Memorial 5K 2027",
+    "series": "tom brennan memorial 5k",
+    "race": "5k",
+    "time": "00:18:55",
+    "place": "150",
+    "category": "F50",
+    "cat_place": "1",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/tom_brennan_memorial_5k_2027/6484/results",
+    "highlights": [
+     "1st F50"
+    ]
+   },
+   {
     "date": "2026-12-05",
     "event": "Donore Harriers Jingle Bells 5k and family fun run 2026",
     "series": "donore harriers jingle bells 5k and family fun run",
@@ -3367,10 +3434,12 @@
    }
   ],
   "name": "Mary Leech",
-  "races": 5,
+  "races": 6,
   "first_seen": "2026-05-03",
-  "latest": "2026-12-05",
-  "highlights": []
+  "latest": "2027-01-01",
+  "highlights": [
+   "1st F50 — Tom Brennan Memorial 5K 2027 (2027-01-01)"
+  ]
  },
  "mary mcdonnell": {
   "results": [
@@ -3528,6 +3597,19 @@
  "mike staunton": {
   "results": [
    {
+    "date": "2027-01-01",
+    "event": "Tom Brennan Memorial 5K 2027",
+    "series": "tom brennan memorial 5k",
+    "race": "5k",
+    "time": "00:25:40",
+    "place": "374",
+    "category": "M60",
+    "cat_place": "6",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/tom_brennan_memorial_5k_2027/6484/results",
+    "highlights": []
+   },
+   {
     "date": "2026-12-27",
     "event": "Rita & Robbie Christmas 5K 2026",
     "series": "rita robbie christmas 5k",
@@ -3594,9 +3676,9 @@
    }
   ],
   "name": "Mike Staunton",
-  "races": 5,
+  "races": 6,
   "first_seen": "2026-01-11",
-  "latest": "2026-12-27",
+  "latest": "2027-01-01",
   "highlights": []
  },
  "morgan reid": {
@@ -3672,6 +3754,19 @@
  "donnelly niall": {
   "results": [
    {
+    "date": "2027-01-01",
+    "event": "Tom Brennan Memorial 5K 2027",
+    "series": "tom brennan memorial 5k",
+    "race": "5k",
+    "time": "00:18:32",
+    "place": "134",
+    "category": "M50",
+    "cat_place": "4",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/tom_brennan_memorial_5k_2027/6484/results",
+    "highlights": []
+   },
+   {
     "date": "2026-12-05",
     "event": "Donore Harriers Jingle Bells 5k and family fun run 2026",
     "series": "donore harriers jingle bells 5k and family fun run",
@@ -3740,9 +3835,9 @@
    }
   ],
   "name": "Niall Donnelly",
-  "races": 5,
+  "races": 6,
   "first_seen": "2026-05-20",
-  "latest": "2026-12-05",
+  "latest": "2027-01-01",
   "highlights": [
    "3rd in 800m Men Grade D — Dublin Graded Meet 5 2026 (2026-06-14)"
   ]
@@ -3793,6 +3888,21 @@
  },
  "nuala reilly": {
   "results": [
+   {
+    "date": "2027-01-01",
+    "event": "Tom Brennan Memorial 5K 2027",
+    "series": "tom brennan memorial 5k",
+    "race": "5k",
+    "time": "00:25:37",
+    "place": "371",
+    "category": "F70",
+    "cat_place": "1",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/tom_brennan_memorial_5k_2027/6484/results",
+    "highlights": [
+     "1st F70"
+    ]
+   },
    {
     "date": "2026-12-27",
     "event": "Rita & Robbie Christmas 5K 2026",
@@ -3916,10 +4026,11 @@
    }
   ],
   "name": "Nuala Reilly",
-  "races": 9,
+  "races": 10,
   "first_seen": "2026-02-01",
-  "latest": "2026-12-27",
+  "latest": "2027-01-01",
   "highlights": [
+   "1st F70 — Tom Brennan Memorial 5K 2027 (2027-01-01)",
    "1st F70 — Rita & Robbie Christmas 5K 2026 (2026-12-27)",
    "1st F70 — Drogheda Christmas 5k 2026 (2026-12-20)"
   ]
@@ -4102,6 +4213,19 @@
  "kierans paul": {
   "results": [
    {
+    "date": "2027-01-01",
+    "event": "Tom Brennan Memorial 5K 2027",
+    "series": "tom brennan memorial 5k",
+    "race": "5k",
+    "time": "00:23:06",
+    "place": "319",
+    "category": "M35",
+    "cat_place": "45",
+    "source": "myrunresults",
+    "url": "https://www.myrunresults.com/events/tom_brennan_memorial_5k_2027/6484/results",
+    "highlights": []
+   },
+   {
     "date": "2026-07-31",
     "event": "Streets of Athboy 5k 2026",
     "series": "streets of athboy 5k",
@@ -4168,9 +4292,9 @@
    }
   ],
   "name": "Paul Kierans",
-  "races": 5,
+  "races": 6,
   "first_seen": "2026-02-01",
-  "latest": "2026-07-31",
+  "latest": "2027-01-01",
   "highlights": []
  },
  "ardle mac paul": {

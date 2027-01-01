@@ -51,7 +51,7 @@
    }
   }
  },
- "last_run": "2027-01-01T04:03:37+00:00",
+ "last_run": "2027-01-01T12:32:27+00:00",
  "myrunresults": {
   "events": {
    "5900": {
@@ -186,6 +186,12 @@
     "ddac": 0,
     "name": "ALSAA Sidea Pexpo Schools"
    },
+   "6484": {
+    "checked": "2027-01-01T12:32",
+    "date": "2027-01-01",
+    "ddac": 8,
+    "name": "Tom Brennan Memorial 5K 2027"
+   },
    "6487": {
     "checked": "2026-12-31T23:44",
     "date": "2026-12-27",
@@ -221,6 +227,12 @@
     "date": "2026-11-24",
     "ddac": 0,
     "name": "Day 2 Sidea Pexpo Schools Games National Basketball Arena"
+   },
+   "6672": {
+    "checked": "2027-01-01T12:32",
+    "date": "2027-01-01",
+    "ddac": 0,
+    "name": "Beaufort 10K & 5K Road Race 2027"
    },
    "6675": {
     "checked": "2026-12-03T17:59",
@@ -3303,7 +3315,7 @@
     "via": "popupraces"
    },
    "434421": {
-    "checked": "2027-01-01T04:03",
+    "checked": "2027-01-01T12:32",
     "date": "2026-12-31",
     "ddac": 0,
     "name": "New Year\u2019s Eve 10K Road Race 2026",
@@ -3394,7 +3406,7 @@
     "via": "raceresult"
    },
    "441039": {
-    "checked": "2027-01-01T04:03",
+    "checked": "2027-01-01T12:32",
     "date": "2026-12-31",
     "ddac": 0,
     "name": "Team7 5km",
@@ -3422,14 +3434,14 @@
     "via": "raceresult"
    },
    "441517": {
-    "checked": "2027-01-01T04:03",
+    "checked": "2027-01-01T12:32",
     "date": "2026-12-28",
     "ddac": 0,
     "name": "Tramore AC Baldy man 2026",
     "via": "raceresult"
    },
    "441671": {
-    "checked": "2027-01-01T04:03",
+    "checked": "2027-01-01T12:32",
     "date": "2026-12-28",
     "ddac": 0,
     "name": "Ardagh Challenge 2026",
@@ -3443,24 +3455,31 @@
     "via": "raceresult"
    },
    "441715": {
-    "checked": "2027-01-01T04:03",
+    "checked": "2027-01-01T12:32",
     "date": "2026-12-28",
     "ddac": 0,
     "name": "Fivemiletown District Christmas 5k",
     "via": "raceresult"
    },
    "441725": {
-    "checked": "2027-01-01T04:03",
+    "checked": "2027-01-01T12:32",
     "date": "2026-12-28",
     "ddac": 0,
     "name": "Benbulben 5K 2026",
     "via": "raceresult"
    },
    "442027": {
-    "checked": "2027-01-01T04:03",
+    "checked": "2027-01-01T12:32",
     "date": "2026-12-31",
     "ddac": 0,
     "name": "Cill Dara Rugby  510 2026",
+    "via": "raceresult"
+   },
+   "442181": {
+    "checked": "2027-01-01T12:32",
+    "date": "2027-01-01",
+    "ddac": 0,
+    "name": "Kilmurry NS 5-10km",
     "via": "raceresult"
    }
   },
