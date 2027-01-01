@@ -941,11 +941,12 @@
   "first_seen": "2027-01-01T12:32:13+00:00",
   "key": "27b65ed416030d69",
   "match": "confident",
-  "place": "180",
+  "place": "181",
   "race": "5k",
-  "raw": "180 | John | COOPER | Drogheda and District A.C. | 00:19:37 | M55 | 2 | 5k",
+  "raw": "181 | John | COOPER | Drogheda and District A.C. | 00:19:37 | M55 | 2 | 5k",
   "source": "myrunresults",
   "time": "00:19:37",
+  "updated": "2027-01-01T20:30:15+00:00",
   "url": "https://www.myrunresults.com/events/tom_brennan_memorial_5k_2027/6484/results"
  },
  "28c9f4812c77af1e": {
@@ -1106,11 +1107,12 @@
   "first_seen": "2027-01-01T12:32:13+00:00",
   "key": "2cd552f7fb8e0acf",
   "match": "confident",
-  "place": "148",
+  "place": "149",
   "race": "5k",
-  "raw": "148 | John | PERKINS | Drogheda and District A.C. | 00:18:50 | M45 | 13 | 5k",
+  "raw": "149 | John | PERKINS | Drogheda and District A.C. | 00:18:50 | M45 | 13 | 5k",
   "source": "myrunresults",
   "time": "00:18:50",
+  "updated": "2027-01-01T20:30:15+00:00",
   "url": "https://www.myrunresults.com/events/tom_brennan_memorial_5k_2027/6484/results"
  },
  "2ce412971f4eee4e": {
@@ -2985,11 +2987,12 @@
   "first_seen": "2027-01-01T12:32:13+00:00",
   "key": "673affb0f1bf90fa",
   "match": "confident",
-  "place": "204",
+  "place": "205",
   "race": "5k",
-  "raw": "204 | Joe | HAMMEL | Drogheda and District A.C. | 00:19:58 | M50 | 7 | 5k",
+  "raw": "205 | Joe | HAMMEL | Drogheda and District A.C. | 00:19:58 | M50 | 7 | 5k",
   "source": "myrunresults",
   "time": "00:19:58",
+  "updated": "2027-01-01T20:30:15+00:00",
   "url": "https://www.myrunresults.com/events/tom_brennan_memorial_5k_2027/6484/results"
  },
  "6868e34350474e00": {
@@ -3227,11 +3230,12 @@
   "first_seen": "2027-01-01T12:32:13+00:00",
   "key": "754f124d52c750be",
   "match": "confident",
-  "place": "150",
+  "place": "151",
   "race": "5k",
-  "raw": "150 | Mary | LEECH | Drogheda and District A.C. | 00:18:55 | F50 | 1 | 5k",
+  "raw": "151 | Mary | LEECH | Drogheda and District A.C. | 00:18:55 | F50 | 1 | 5k",
   "source": "myrunresults",
   "time": "00:18:55",
+  "updated": "2027-01-01T20:30:15+00:00",
   "url": "https://www.myrunresults.com/events/tom_brennan_memorial_5k_2027/6484/results"
  },
  "75634b904fbeec68": {
@@ -3592,11 +3596,12 @@
   "first_seen": "2027-01-01T12:32:13+00:00",
   "key": "86d4a572b90bd79e",
   "match": "confident",
-  "place": "371",
+  "place": "372",
   "race": "5k",
-  "raw": "371 | Nuala | REILLY | Drogheda and District A.C. | 00:25:37 | F70 | 1 | 5k",
+  "raw": "372 | Nuala | REILLY | Drogheda and District A.C. | 00:25:37 | F70 | 1 | 5k",
   "source": "myrunresults",
   "time": "00:25:37",
+  "updated": "2027-01-01T20:30:15+00:00",
   "url": "https://www.myrunresults.com/events/tom_brennan_memorial_5k_2027/6484/results"
  },
  "8941b979c78765ed": {
@@ -3863,7 +3868,7 @@
  },
  "91ef54a00dc7f7db": {
   "athlete": "Paul Kierans",
-  "cat_place": "45",
+  "cat_place": "46",
   "category": "M35",
   "club_raw": "Drogheda and District A.C.",
   "event_date": "2027-01-01",
@@ -3873,11 +3878,12 @@
   "first_seen": "2027-01-01T12:32:13+00:00",
   "key": "91ef54a00dc7f7db",
   "match": "confident",
-  "place": "319",
+  "place": "320",
   "race": "5k",
-  "raw": "319 | Paul | KIERANS | Drogheda and District A.C. | 00:23:06 | M35 | 45 | 5k",
+  "raw": "320 | Paul | KIERANS | Drogheda and District A.C. | 00:23:06 | M35 | 46 | 5k",
   "source": "myrunresults",
   "time": "00:23:06",
+  "updated": "2027-01-01T20:30:15+00:00",
   "url": "https://www.myrunresults.com/events/tom_brennan_memorial_5k_2027/6484/results"
  },
  "952a8160a174efaf": {
@@ -4425,11 +4431,12 @@
   "first_seen": "2027-01-01T12:32:13+00:00",
   "key": "add29022e74e533a",
   "match": "confident",
-  "place": "374",
+  "place": "375",
   "race": "5k",
-  "raw": "374 | Mike | STAUNTON | Drogheda and District A.C. | 00:25:40 | M60 | 6 | 5k",
+  "raw": "375 | Mike | STAUNTON | Drogheda and District A.C. | 00:25:40 | M60 | 6 | 5k",
   "source": "myrunresults",
   "time": "00:25:40",
+  "updated": "2027-01-01T20:30:15+00:00",
   "url": "https://www.myrunresults.com/events/tom_brennan_memorial_5k_2027/6484/results"
  },
  "ae2fcfebaccc488f": {
@@ -5871,11 +5878,12 @@
   "first_seen": "2027-01-01T12:32:13+00:00",
   "key": "ea9c8f8223a9100c",
   "match": "confident",
-  "place": "134",
+  "place": "135",
   "race": "5k",
-  "raw": "134 | Niall | DONNELLY | Drogheda and District A.C. | 00:18:32 | M50 | 4 | 5k",
+  "raw": "135 | Niall | DONNELLY | Drogheda and District A.C. | 00:18:32 | M50 | 4 | 5k",
   "source": "myrunresults",
   "time": "00:18:32",
+  "updated": "2027-01-01T20:30:15+00:00",
   "url": "https://www.myrunresults.com/events/tom_brennan_memorial_5k_2027/6484/results"
  },
  "ec3374fe01e31e81": {
