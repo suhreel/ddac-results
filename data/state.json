@@ -51,7 +51,7 @@
    }
   }
  },
- "last_run": "2027-01-01T20:30:31+00:00",
+ "last_run": "2027-01-02T01:41:24+00:00",
  "myrunresults": {
   "events": {
    "5900": {
@@ -187,7 +187,7 @@
     "name": "ALSAA Sidea Pexpo Schools"
    },
    "6484": {
-    "checked": "2027-01-01T20:30",
+    "checked": "2027-01-02T01:41",
     "date": "2027-01-01",
     "ddac": 8,
     "name": "Tom Brennan Memorial 5K 2027"
@@ -229,7 +229,7 @@
     "name": "Day 2 Sidea Pexpo Schools Games National Basketball Arena"
    },
    "6672": {
-    "checked": "2027-01-01T20:30",
+    "checked": "2027-01-02T01:41",
     "date": "2027-01-01",
     "ddac": 0,
     "name": "Beaufort 10K & 5K Road Race 2027"
@@ -3476,7 +3476,7 @@
     "via": "raceresult"
    },
    "442181": {
-    "checked": "2027-01-01T20:30",
+    "checked": "2027-01-02T01:41",
     "date": "2027-01-01",
     "ddac": 0,
     "name": "Kilmurry NS 5-10km",
